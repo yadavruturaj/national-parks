@@ -2,6 +2,8 @@
 
 A phone-first website that helps families plan trips to US national parks.
 
+**Live site:** https://yadavruturaj.github.io/national-parks/
+
 ## Features
 - Map with a pin for each park
 - Filters: state, month of visit, and "Good for little kids"
@@ -16,7 +18,7 @@ Bryce Canyon, Arches, Mount Rainier and Cuyahoga Valley.
 Open it from a web address, not by double-clicking `index.html`.
 OpenStreetMap blocks map pictures for pages opened straight from a folder (`file://`).
 - **On this computer:** start the `national-parks` preview server (`.claude/launch.json`), then go to http://localhost:5518
-- **Once published:** the GitHub Pages address works everywhere.
+- **Anywhere, including phones:** the live site link above (GitHub Pages).
 
 ## Files
 | File | What it does |
