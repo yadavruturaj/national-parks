@@ -1,0 +1,48 @@
+# 🏞️ National Parks of the United States
+
+A phone-first website that helps families plan trips to US national parks.
+
+## Features
+- Map with a pin for each park
+- Filters: state, month of visit, and "Good for little kids"
+- A page for each park: must sees with kid ratings, popular photo spots,
+  best months, airports with driving times, and the official park link
+
+It starts with 8 parks: Yellowstone, Grand Canyon, Yosemite, Great Smoky Mountains,
+Zion, Acadia, Rocky Mountain and Everglades.
+
+## Files
+| File | What it does |
+|---|---|
+| `index.html`, `app.js` | Home page: filters, map and park cards |
+| `park.html`, `park.js` | Detail page, for example `park.html?id=zion` |
+| `parks.js` | All park facts |
+| `common.js` | Helpers used by both pages |
+| `styles.css` | Look and layout |
+| `PLAN.md` | The version 1 plan |
+
+## Add a park
+Copy one `{ ... }` block in `parks.js`, paste it at the end of the list and change the details.
+Use only public domain photos and credit them.
+
+## Rules
+- **Kid ratings:** Easy = strollers or short flat paths. Moderate = ages 6 and up. Hard = teens and adults.
+- **Good for little kids:** at least 3 must sees are rated Easy.
+- **Nearest airport:** the closest one with regular airline flights.
+
+## About the information (November 2026)
+- **Checked by web search:** several closures and reservation rules
+  (Yellowstone, Grand Canyon North Rim, Yosemite, Laurel Falls, Acadia, Rocky Mountain).
+- **Driving times:** estimates from the OSRM route service, rounded, without traffic.
+- **Not yet checked page by page:** must sees, kid ratings, popular photo spots, best months
+  and some "Good to know" notes. These come from general knowledge.
+  Compare them with the official park pages.
+
+## Credits
+- Maps: [Leaflet](https://leafletjs.com) and [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
+- Photos: public domain images from Wikimedia Commons, credited on each park page
+
+## Version history
+- **v0.3** Month and little-kid filters, better map fit on phones
+- **v0.2** All 8 parks and park detail pages
+- **v0.1** Home page with map, state dropdown and 2 parks
