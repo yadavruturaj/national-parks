@@ -3,10 +3,11 @@
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July",
   "August", "September", "October", "November", "December"];
 
+// Kid ratings. "meaning" is the help text shown when someone hovers over or taps a rating.
 const LEVELS = {
-  easy: { icon: "🟢", label: "Easy", meaning: "Strollers or short flat paths" },
-  moderate: { icon: "🟡", label: "Moderate", meaning: "Fine for kids aged 6 and up" },
-  hard: { icon: "🔴", label: "Hard", meaning: "Teens and adults only" }
+  easy: { label: "Easy", meaning: "Strollers or short flat paths" },
+  moderate: { label: "Moderate", meaning: "Fine for kids aged 6 and up" },
+  hard: { label: "Hard", meaning: "Teens and adults only" }
 };
 
 // Makes a new HTML element. Text is added safely, never as raw HTML.
@@ -17,25 +18,17 @@ function el(tag, attributes = {}, ...children) {
   return node;
 }
 
-// "June, July, August"
+// "Jun, Jul, Aug"
 function monthList(numbers) {
   return numbers.map(n => MONTHS[n - 1].slice(0, 3)).join(", ");
 }
 
 // A park photo that shows a friendly placeholder if the image cannot load.
-function parkPhoto(park) {
-  const img = el("img", { src: park.photo.src, alt: park.photo.alt, loading: "lazy" });
+function parkPhoto(park, className = "") {
+  const img = el("img", { src: park.photo.src, alt: park.photo.alt, class: className });
   img.addEventListener("error", () => {
-    img.replaceWith(el("div", { class: "no-photo", role: "img", "aria-label": park.photo.alt },
+    img.replaceWith(el("div", { class: `no-photo ${className}`, role: "img", "aria-label": park.photo.alt },
       "🏞️ Photo not available"));
   });
   return img;
-}
-
-function showLegend() {
-  const list = document.getElementById("legend");
-  for (const level of Object.values(LEVELS)) {
-    list.append(el("li", {},
-      el("strong", {}, `${level.icon} ${level.label}: `), level.meaning));
-  }
 }

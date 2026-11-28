@@ -43,6 +43,7 @@ Use only public domain photos and credit them.
 - Photos: public domain images from Wikimedia Commons, credited on each park page
 
 ## Version history
+- **v0.4** New look: photo headers, modern fonts and cards; kid ratings explained on hover or tap instead of a legend
 - **v0.3** Month and little-kid filters, better map fit on phones
 - **v0.2** All 8 parks and park detail pages
 - **v0.1** Home page with map, state dropdown and 2 parks

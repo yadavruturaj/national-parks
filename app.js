@@ -27,6 +27,8 @@ let map;
 let pins;
 let shownParks = [];
 
+const parkLink = park => `park.html?id=${park.id}`;
+
 function setUpMap() {
   // If the map library did not load, the park list still works.
   if (typeof L === "undefined") {
@@ -62,7 +64,7 @@ function showPins(parks) {
       el("strong", {}, park.name),
       el("span", {}, park.states.join(", ")),
       el("span", {}, `Best: ${monthList(park.bestMonths)}`),
-      el("a", { href: parkLink(park) }, "See details"));
+      el("a", { href: parkLink(park) }, "See details →"));
     L.marker([park.lat, park.lng], { title: park.name, alt: park.name })
       .bindPopup(preview, { minWidth: 200 })
       .addTo(pins);
@@ -71,17 +73,20 @@ function showPins(parks) {
   fitMap();
 }
 
-const parkLink = park => `park.html?id=${park.id}`;
-
 function parkCard(park) {
   return el("li", { class: "card" },
-    parkPhoto(park),
-    el("div", { class: "card-text" },
-      el("h2", {}, el("a", { href: parkLink(park) }, park.name)),
-      el("p", { class: "states" }, park.states.join(", ")),
+    el("div", { class: "card-media" },
+      parkPhoto(park),
+      el("span", { class: "state-chip" }, park.states.join(" · "))),
+    el("div", { class: "card-body" },
+      el("h3", {}, el("a", { href: parkLink(park) }, park.name)),
       el("p", {}, park.summary),
-      el("p", {}, el("strong", {}, "Best months: "), monthList(park.bestMonths)),
-      el("a", { class: "button", href: parkLink(park) }, `See ${park.name} details`)));
+      el("div", {},
+        el("span", { class: "label-small" }, "Best months"),
+        el("ul", { class: "month-chips" },
+          ...park.bestMonths.map(n => el("li", {}, MONTHS[n - 1].slice(0, 3))))),
+      el("a", { class: "button", href: parkLink(park), "aria-label": `Explore ${park.name}` },
+        "Explore ", el("span", { "aria-hidden": "true" }, "→"))));
 }
 
 // A park is good for little kids when enough of its must sees are rated Easy.
@@ -90,7 +95,7 @@ const goodForLittleKids = park =>
   park.mustSees.filter(place => place.level === "easy").length >= EASY_NEEDED;
 
 function statusMessage(state, inState, count) {
-  if (count > 0) return `Showing ${count} ${count === 1 ? "park" : "parks"}.`;
+  if (count > 0) return `Showing ${count} ${count === 1 ? "park" : "parks"}`;
   if (state && !STATES_WITH_PARKS.includes(state)) {
     return `${state} has no national park. Try a neighboring state!`;
   }
@@ -125,6 +130,5 @@ for (const name of ALL_STATES) stateSelect.append(el("option", { value: name }, 
 MONTHS.forEach((name, index) => monthSelect.append(el("option", { value: index + 1 }, name)));
 for (const control of [stateSelect, monthSelect, littleKids]) control.addEventListener("change", update);
 clearButton.addEventListener("click", clearFilters);
-showLegend();
 setUpMap();
 update();
