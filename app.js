@@ -57,7 +57,8 @@ function showPins(parks) {
       parkPhoto(park),
       el("strong", {}, park.name),
       el("span", {}, park.states.join(", ")),
-      el("span", {}, `Best: ${monthList(park.bestMonths)}`));
+      el("span", {}, `Best: ${monthList(park.bestMonths)}`),
+      el("a", { href: parkLink(park) }, "See details"));
     L.marker([park.lat, park.lng], { title: park.name, alt: park.name })
       .bindPopup(preview, { minWidth: 200 })
       .addTo(pins);
@@ -66,14 +67,17 @@ function showPins(parks) {
   fitMap();
 }
 
+const parkLink = park => `park.html?id=${park.id}`;
+
 function parkCard(park) {
   return el("li", { class: "card" },
     parkPhoto(park),
     el("div", { class: "card-text" },
-      el("h2", {}, park.name),
+      el("h2", {}, el("a", { href: parkLink(park) }, park.name)),
       el("p", { class: "states" }, park.states.join(", ")),
       el("p", {}, park.summary),
-      el("p", {}, el("strong", {}, "Best months: "), monthList(park.bestMonths))));
+      el("p", {}, el("strong", {}, "Best months: "), monthList(park.bestMonths)),
+      el("a", { class: "button", href: parkLink(park) }, `See ${park.name} details`)));
 }
 
 function statusMessage(state, count) {
