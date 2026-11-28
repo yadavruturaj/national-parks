@@ -8,8 +8,9 @@ A phone-first website that helps families plan trips to US national parks.
 - A page for each park: must sees with kid ratings, popular photo spots,
   best months, airports with driving times, and the official park link
 
-It starts with 8 parks: Yellowstone, Grand Canyon, Yosemite, Great Smoky Mountains,
-Zion, Acadia, Rocky Mountain and Everglades.
+It has 16 parks so far: Yellowstone, Grand Canyon, Yosemite, Great Smoky Mountains,
+Zion, Acadia, Rocky Mountain, Everglades, Grand Teton, Joshua Tree, Olympic, Glacier,
+Bryce Canyon, Arches, Mount Rainier and Cuyahoga Valley.
 
 ## How to open it
 Open it from a web address, not by double-clicking `index.html`.
@@ -30,6 +31,8 @@ OpenStreetMap blocks map pictures for pages opened straight from a folder (`file
 ## Add a park
 Copy one `{ ... }` block in `parks.js`, paste it at the end of the list and change the details.
 Use only public domain photos and credit them.
+If the photo crops badly on phones, add `position` to its photo details (for example `"15% center"`)
+to choose which part stays in view.
 
 ## Rules
 - **Kid ratings:** Easy = strollers or short flat paths. Moderate = ages 6 and up. Hard = teens and adults.
@@ -38,8 +41,11 @@ Use only public domain photos and credit them.
 
 ## About the information (November 2026)
 - **Checked by web search:** several closures and reservation rules
-  (Yellowstone, Grand Canyon North Rim, Yosemite, Laurel Falls, Acadia, Rocky Mountain).
-- **Driving times:** estimates from the OSRM route service, rounded, without traffic.
+  (Yellowstone, Grand Canyon North Rim, Yosemite, Laurel Falls, Acadia, Rocky Mountain,
+  Arches, Glacier, Mount Rainier, Grand Teton construction, Joshua Tree, Cuyahoga Valley).
+- **Driving times:** typical times without traffic, rounded. The OSRM route service was tried first,
+  but it overestimated by about a third (for example, Las Vegas to Zion as 3 hr 47 min instead of
+  about 2 hr 45 min), so its numbers are not used.
 - **Not yet checked page by page:** must sees, kid ratings, popular photo spots, best months
   and some "Good to know" notes. These come from general knowledge.
   Compare them with the official park pages.
@@ -49,6 +55,7 @@ Use only public domain photos and credit them.
 - Photos: public domain images from Wikimedia Commons, credited on each park page
 
 ## Version history
+- **v0.5** 8 more parks (16 in all), more realistic airport driving times, photo crop setting
 - **v0.4.1** Friendly map message when the page is opened straight from a folder
 - **v0.4** New look: photo headers, modern fonts and cards; kid ratings explained on hover or tap instead of a legend
 - **v0.3** Month and little-kid filters, better map fit on phones

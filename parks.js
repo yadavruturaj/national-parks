@@ -30,8 +30,8 @@ const PARKS = [
       { name: "Lower Falls from Artist Point", level: "easy", why: "A tall waterfall in a golden canyon, a short walk from parking." }
     ],
     airports: [
-      { label: "Nearest", code: "WYS", name: "Yellowstone Airport, West Yellowstone", drive: "about 1 hr 20 min", note: "Flights are seasonal. Check that they run in your month." },
-      { label: "Major", code: "BZN", name: "Bozeman Yellowstone International", drive: "about 3 hr", note: "" }
+      { label: "Nearest", code: "WYS", name: "Yellowstone Airport, West Yellowstone", drive: "about 1 hr", note: "Flights are seasonal. Check that they run in your month." },
+      { label: "Major", code: "BZN", name: "Bozeman Yellowstone International", drive: "about 2 hr 45 min", note: "" }
     ],
     driveTo: "Old Faithful",
     goodToKnow: "Biscuit Basin has been closed since a 2024 hydrothermal explosion.",
@@ -65,8 +65,8 @@ const PARKS = [
       { name: "Ooh Aah Point", level: "moderate", why: "A short, steep hike to a very popular photo ledge." }
     ],
     airports: [
-      { label: "Nearest", code: "FLG", name: "Flagstaff Pulliam", drive: "about 1 hr 50 min", note: "A tiny airport (GCN) sits near the entrance, with very limited flights." },
-      { label: "Major", code: "PHX", name: "Phoenix Sky Harbor", drive: "about 4 hr 20 min", note: "" }
+      { label: "Nearest", code: "FLG", name: "Flagstaff Pulliam", drive: "about 1 hr 30 min", note: "A tiny airport (GCN) sits near the entrance, with very limited flights." },
+      { label: "Major", code: "PHX", name: "Phoenix Sky Harbor", drive: "about 3 hr 30 min", note: "" }
     ],
     driveTo: "South Rim Village",
     goodToKnow: "These details cover the South Rim. The North Rim is seasonal and still recovering from a 2025 fire.",
@@ -102,7 +102,7 @@ const PARKS = [
     ],
     airports: [
       { label: "Nearest", code: "FAT", name: "Fresno Yosemite International", drive: "about 2 hr 30 min", note: "" },
-      { label: "Major", code: "SFO", name: "San Francisco International", drive: "about 4 hr 30 min", note: "" }
+      { label: "Major", code: "SFO", name: "San Francisco International", drive: "about 4 hr", note: "" }
     ],
     driveTo: "Yosemite Valley",
     goodToKnow: "No entry reservation was required in 2026. Rules can change from year to year.",
@@ -137,8 +137,8 @@ const PARKS = [
       { name: "Sunset at Morton Overlook", level: "easy", why: "A roadside favorite for glowing mountain layers." }
     ],
     airports: [
-      { label: "Nearest", code: "TYS", name: "Knoxville McGhee Tyson", drive: "about 1 hr 20 min", note: "" },
-      { label: "Major", code: "ATL", name: "Atlanta Hartsfield-Jackson", drive: "about 4 hr 45 min", note: "" }
+      { label: "Nearest", code: "TYS", name: "Knoxville McGhee Tyson", drive: "about 1 hr", note: "" },
+      { label: "Major", code: "ATL", name: "Atlanta Hartsfield-Jackson", drive: "about 3 hr 45 min", note: "" }
     ],
     driveTo: "Sugarlands Visitor Center",
     goodToKnow: "Laurel Falls Trail is closed for repairs. A parking tag is needed to park for more than 15 minutes.",
@@ -173,8 +173,8 @@ const PARKS = [
       { name: "Canyon Overlook Trail", level: "moderate", why: "A short hike to a wide canyon view. Watch children near drop-offs." }
     ],
     airports: [
-      { label: "Nearest", code: "SGU", name: "St. George Regional", drive: "about 1 hr 10 min", note: "" },
-      { label: "Major", code: "LAS", name: "Las Vegas Harry Reid International", drive: "about 3 hr 45 min", note: "Utah is usually one hour ahead of Las Vegas." }
+      { label: "Nearest", code: "SGU", name: "St. George Regional", drive: "about 1 hr", note: "" },
+      { label: "Major", code: "LAS", name: "Las Vegas Harry Reid International", drive: "about 2 hr 45 min", note: "Utah is usually one hour ahead of Las Vegas." }
     ],
     driveTo: "Zion Canyon Visitor Center",
     goodToKnow: "Check the official page for trail, tunnel and permit updates before you go.",
@@ -210,7 +210,7 @@ const PARKS = [
     ],
     airports: [
       { label: "Nearest", code: "BHB", name: "Hancock County-Bar Harbor", drive: "about 20 min", note: "Small airport with few flights." },
-      { label: "Major", code: "BGR", name: "Bangor International", drive: "about 1 hr 25 min", note: "" }
+      { label: "Major", code: "BGR", name: "Bangor International", drive: "about 1 hr 10 min", note: "" }
     ],
     driveTo: "Hulls Cove Visitor Center",
     goodToKnow: "In 2026, Cadillac Summit Road needed a vehicle reservation from May 20 to October 25.",
@@ -285,6 +285,291 @@ const PARKS = [
     driveTo: "Ernest Coe Visitor Center",
     goodToKnow: "Shark Valley has its own entrance, away from the main park road. Fires and water levels can cause closures.",
     officialUrl: "https://www.nps.gov/ever/index.htm",
+    lastChecked: "November 2026"
+  },
+  {
+    id: "grand-teton",
+    name: "Grand Teton",
+    states: ["Wyoming"],
+    lat: 43.7904,
+    lng: -110.6818,
+    summary: "Jagged peaks rising straight up from lakes, rivers and sagebrush.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Snake_River_Overlook_%2832804892492%29.jpg/1280px-Snake_River_Overlook_%2832804892492%29.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Snake_River_Overlook_(32804892492).jpg",
+      credit: "Grand Teton National Park, National Park Service",
+      alt: "Snowy Teton peaks glowing pink at dawn above dark pine trees."
+    },
+    bestMonths: [6, 7, 8, 9],
+    weatherNote: "Snow can linger into June. Teton Park Road closes to cars from about November to April.",
+    crowdNote: "July and August are busiest. September brings fall colors and fewer people.",
+    mustSees: [
+      { name: "Jenny Lake", level: "easy", note: "Paved paths by the visitor center. A boat shuttle crosses the lake in summer." },
+      { name: "Hidden Falls and Inspiration Point", level: "moderate", note: "Take the boat across Jenny Lake, then climb a short, rocky trail to the falls." },
+      { name: "Oxbow Bend", level: "easy", note: "A roadside turnout with mountain reflections. Look for moose and otters." },
+      { name: "String Lake", level: "easy", note: "Shallow, calm water that's popular for wading and picnics." }
+    ],
+    social: [
+      { name: "Mormon Row barns", level: "easy", why: "Old wooden barns in front of the Tetons, among the most photographed barns in the country." },
+      { name: "Schwabacher Landing", level: "easy", why: "Calm beaver ponds mirror the mountains, especially at sunrise." }
+    ],
+    airports: [
+      { label: "Nearest", code: "JAC", name: "Jackson Hole Airport", drive: "about 20 min", note: "The only commercial airport inside a US national park." },
+      { label: "Major", code: "SLC", name: "Salt Lake City International", drive: "about 5 hr", note: "" }
+    ],
+    driveTo: "Jenny Lake",
+    goodToKnow: "2026 construction affects the Taggart Lake trailhead, Death Canyon Road and the road near the Moose entrance. Expect delays.",
+    officialUrl: "https://www.nps.gov/grte/index.htm",
+    lastChecked: "November 2026"
+  },
+  {
+    id: "joshua-tree",
+    name: "Joshua Tree",
+    states: ["California"],
+    lat: 33.8734,
+    lng: -115.9010,
+    summary: "Twisty Joshua trees and giant boulders kids love to scramble on.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Joshua_Tree_National_Park_%2814266992010%29.jpg/1280px-Joshua_Tree_National_Park_%2814266992010%29.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Joshua_Tree_National_Park_(14266992010).jpg",
+      credit: "Joshua Tree National Park, National Park Service",
+      alt: "A large tan boulder in front of desert dotted with Joshua trees and rocky hills."
+    },
+    bestMonths: [2, 3, 4, 10, 11],
+    weatherNote: "Summer days are dangerously hot, often over 100°F. Winter nights can drop below freezing.",
+    crowdNote: "Spring weekends and holidays are busiest. Entrance lines can be long.",
+    mustSees: [
+      { name: "Hidden Valley", level: "easy", note: "A 1-mile loop among boulders, great for little climbers." },
+      { name: "Barker Dam", level: "easy", note: "A flat 1.1-mile loop to a small old dam. Look for bighorn sheep." },
+      { name: "Cholla Cactus Garden", level: "easy", note: "A short path through fuzzy-looking cactus. Don't touch: the spines stick hard." },
+      { name: "Skull Rock", level: "easy", note: "A boulder that looks like a skull, right next to the road." },
+      { name: "Ryan Mountain", level: "hard", note: "A steep 3-mile round trip with views over the whole park." }
+    ],
+    social: [
+      { name: "Arch Rock", level: "easy", why: "A natural rock arch on a short trail, famous for night sky photos." },
+      { name: "Keys View at sunset", level: "easy", why: "A paved overlook with huge views over the Coachella Valley." }
+    ],
+    airports: [
+      { label: "Nearest", code: "PSP", name: "Palm Springs International", drive: "about 50 min", note: "" },
+      { label: "Major", code: "LAX", name: "Los Angeles International", drive: "about 2 hr 30 min", note: "Often much longer in Los Angeles traffic." }
+    ],
+    driveTo: "Joshua Tree Visitor Center",
+    goodToKnow: "There's no water in most of the park, so bring plenty for everyone. The 49 Palms Oasis Trail closes June 1 to September 30 because of heat.",
+    officialUrl: "https://www.nps.gov/jotr/index.htm",
+    lastChecked: "November 2026"
+  },
+  {
+    id: "olympic",
+    name: "Olympic",
+    states: ["Washington"],
+    lat: 47.8021,
+    lng: -123.6044,
+    summary: "Mossy rain forests, wild beaches and snowy mountains in one park.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Hoh_Rainforest%2C_mossy_log_tree_NPS_Photo_%2816680304244%29.jpg/1280px-Hoh_Rainforest%2C_mossy_log_tree_NPS_Photo_%2816680304244%29.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Hoh_Rainforest,_mossy_log_tree_NPS_Photo_(16680304244).jpg",
+      credit: "Olympic National Park, National Park Service",
+      alt: "Thick green moss covering fallen logs and tree roots in the Hoh Rain Forest."
+    },
+    bestMonths: [7, 8, 9],
+    weatherNote: "Rain is common most of the year. July to September is driest. Hurricane Ridge gets deep snow in winter.",
+    crowdNote: "Summer is busiest, especially at Hurricane Ridge and the Hoh Rain Forest. Arrive early.",
+    mustSees: [
+      { name: "Hall of Mosses, Hoh Rain Forest", level: "easy", note: "A flat 0.8-mile loop under trees draped in moss." },
+      { name: "Hurricane Ridge", level: "easy", note: "Drive up to meadows with mountain views. Short paved paths start at the parking area." },
+      { name: "Lake Crescent", level: "easy", note: "A deep, clear blue lake with picnic spots along the shore." },
+      { name: "Marymere Falls", level: "moderate", note: "A forest trail to a tall waterfall. The last part has steep stairs." },
+      { name: "Rialto Beach", level: "moderate", note: "Walk the beach to Hole-in-the-Wall. Check the tide times: you can only reach it at low tide." }
+    ],
+    social: [
+      { name: "Ruby Beach", level: "easy", why: "Sea stacks and piles of driftwood, a short walk from the parking lot." },
+      { name: "Sol Duc Falls", level: "moderate", why: "A waterfall that splits into several streams, 1.6 miles round trip." }
+    ],
+    airports: [
+      { label: "Nearest and major", code: "SEA", name: "Seattle-Tacoma International", drive: "about 2 hr 30 min to 3 hr", note: "Some routes use a car ferry across Puget Sound." }
+    ],
+    driveTo: "Port Angeles",
+    goodToKnow: "The park is huge and no road crosses the middle. Plan one area per day. Hurricane Ridge has few services since its lodge burned in 2023.",
+    officialUrl: "https://www.nps.gov/olym/index.htm",
+    lastChecked: "November 2026"
+  },
+  {
+    id: "glacier",
+    name: "Glacier",
+    states: ["Montana"],
+    lat: 48.7596,
+    lng: -113.7870,
+    summary: "Turquoise lakes, waterfalls and one of America's most famous mountain roads.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Glacier_National_Park_Wild_Goose_Island_4295.jpg/1280px-Glacier_National_Park_Wild_Goose_Island_4295.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Glacier_National_Park_Wild_Goose_Island_4295.jpg",
+      credit: "National Park Service Digital Image Archives",
+      alt: "Wild Goose Island in blue St. Mary Lake, with tall mountains on both sides."
+    },
+    bestMonths: [7, 8, 9],
+    weatherNote: "Going-to-the-Sun Road usually opens all the way only in late June or July, and closes in mid-October.",
+    crowdNote: "July and August are very busy. Early September is calmer.",
+    mustSees: [
+      { name: "Going-to-the-Sun Road", level: "easy", note: "A famous scenic drive with lots of pullouts. Vehicles over 21 feet long can't drive the middle section." },
+      { name: "Trail of the Cedars", level: "easy", note: "A flat boardwalk loop through giant old cedars." },
+      { name: "Lake McDonald", level: "easy", note: "Colorful pebbles along the shore, great for skipping stones." },
+      { name: "Hidden Lake Overlook", level: "moderate", note: "From Logan Pass, 2.7 miles round trip, often over snow in early summer. Watch for mountain goats." },
+      { name: "Avalanche Lake", level: "moderate", note: "Continues from Trail of the Cedars. About 4.5 miles round trip to a lake with waterfalls." }
+    ],
+    social: [
+      { name: "Wild Goose Island", level: "easy", why: "A tiny island in long St. Mary Lake, seen from a roadside pullout." },
+      { name: "Grinnell Glacier", level: "hard", why: "A long hike to a glacier and an icy blue lake, one of the park's most shared views." }
+    ],
+    airports: [
+      { label: "Nearest", code: "GPI", name: "Glacier Park International, Kalispell", drive: "about 35 min", note: "" },
+      { label: "Major", code: "GEG", name: "Spokane International", drive: "about 5 hr", note: "" }
+    ],
+    driveTo: "West Glacier",
+    goodToKnow: "No vehicle reservations are needed in 2026, but the shuttle to Logan Pass needs a ticket and Logan Pass parking is limited to 3 hours.",
+    officialUrl: "https://www.nps.gov/glac/index.htm",
+    lastChecked: "November 2026"
+  },
+  {
+    id: "bryce-canyon",
+    name: "Bryce Canyon",
+    states: ["Utah"],
+    lat: 37.5930,
+    lng: -112.1871,
+    summary: "Thousands of orange rock spires called hoodoos, easy to see from the rim.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Bryce_Canyon_National_Park_BRCA3057.jpg/1280px-Bryce_Canyon_National_Park_BRCA3057.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Bryce_Canyon_National_Park_BRCA3057.jpg",
+      credit: "National Park Service Digital Image Archives",
+      alt: "Tall orange and cream rock spires lit by the sun against a deep blue sky."
+    },
+    bestMonths: [5, 6, 9, 10],
+    weatherNote: "It's high up (8,000 to 9,000 feet), so it's cooler than nearby parks. Winter brings snow.",
+    crowdNote: "Summer is busiest. A free, optional shuttle runs from April to mid-October.",
+    mustSees: [
+      { name: "Sunrise and Sunset Points", level: "easy", note: "Paved paths with views straight over the hoodoos." },
+      { name: "Rim Trail between Sunrise and Sunset Points", level: "easy", note: "A paved, mostly flat half-mile walk. Hold hands near the edge." },
+      { name: "Inspiration Point", level: "easy", note: "One of the widest views. The upper viewpoint is a short uphill walk." },
+      { name: "Navajo Loop and Queen's Garden", level: "moderate", note: "Hike down among the hoodoos. The climb back up is steep. Check that both sides are open." }
+    ],
+    social: [
+      { name: "Thor's Hammer", level: "easy", why: "A hoodoo shaped like a giant hammer, seen from Sunset Point." },
+      { name: "Wall Street", level: "moderate", why: "Tall, narrow canyon walls with trees reaching for the light, on the Navajo Loop." }
+    ],
+    airports: [
+      { label: "Nearest", code: "CDC", name: "Cedar City Regional", drive: "about 1 hr 30 min", note: "Small airport with few flights." },
+      { label: "Major", code: "LAS", name: "Las Vegas Harry Reid International", drive: "about 4 hr", note: "Utah is usually one hour ahead of Las Vegas." }
+    ],
+    driveTo: "Bryce Canyon Visitor Center",
+    goodToKnow: "The high altitude can tire out kids and adults faster. Drink lots of water and take breaks.",
+    officialUrl: "https://www.nps.gov/brca/index.htm",
+    lastChecked: "November 2026"
+  },
+  {
+    id: "arches",
+    name: "Arches",
+    states: ["Utah"],
+    lat: 38.7331,
+    lng: -109.5925,
+    summary: "More than 2,000 natural stone arches in red rock desert.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/First_Light_at_Delicate_Arch_%288709273042%29.jpg/1280px-First_Light_at_Delicate_Arch_%288709273042%29.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:First_Light_at_Delicate_Arch_(8709273042).jpg",
+      credit: "Arches National Park, National Park Service",
+      alt: "Delicate Arch glowing orange in early morning light above a wide sandstone bowl.",
+      position: "15% center"
+    },
+    bestMonths: [3, 4, 5, 9, 10],
+    weatherNote: "Summer is very hot with little shade. Winter is cold but quiet.",
+    crowdNote: "Spring and fall are busy, with long entrance lines by mid-morning. Arrive early.",
+    mustSees: [
+      { name: "Balanced Rock", level: "easy", note: "A huge boulder perched on a thin rock tower, with a short loop around it." },
+      { name: "The Windows", level: "easy", note: "A short, gentle path to several giant arches." },
+      { name: "Double Arch", level: "easy", note: "Two arches joined together, on an easy half-mile walk." },
+      { name: "Delicate Arch Viewpoint", level: "easy", note: "See the famous arch from across a canyon, a short walk from the parking lot." },
+      { name: "Landscape Arch", level: "moderate", note: "A very long, thin arch on a mostly flat gravel trail, about 2 miles round trip." }
+    ],
+    social: [
+      { name: "Delicate Arch up close", level: "hard", why: "The arch on Utah's license plates. The 3-mile hike is steep with no shade, so go early or at sunset." },
+      { name: "Turret Arch through the North Window", level: "easy", why: "Photographers line up at sunrise to frame one arch inside another." }
+    ],
+    airports: [
+      { label: "Nearest", code: "CNY", name: "Canyonlands Regional, Moab", drive: "about 20 min", note: "Small airport with few flights." },
+      { label: "Major", code: "SLC", name: "Salt Lake City International", drive: "about 3 hr 45 min", note: "" }
+    ],
+    driveTo: "Arches Visitor Center",
+    goodToKnow: "No timed entry reservation is needed in 2026. Fiery Furnace hikes and Devils Garden Campground still need their own reservations.",
+    officialUrl: "https://www.nps.gov/arch/index.htm",
+    lastChecked: "November 2026"
+  },
+  {
+    id: "mount-rainier",
+    name: "Mount Rainier",
+    states: ["Washington"],
+    lat: 46.8800,
+    lng: -121.7269,
+    summary: "A giant snowy volcano with wildflower meadows and waterfalls.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Subalpine_Daisies_and_Mount_Rainier_%28b8f3beb2-2ecf-4e8d-b82c-91f22a774983%29.JPG/1280px-Subalpine_Daisies_and_Mount_Rainier_%28b8f3beb2-2ecf-4e8d-b82c-91f22a774983%29.JPG",
+      page: "https://commons.wikimedia.org/wiki/File:Subalpine_Daisies_and_Mount_Rainier_(b8f3beb2-2ecf-4e8d-b82c-91f22a774983).JPG",
+      credit: "National Park Service",
+      alt: "White daisies in a green meadow with snow-covered Mount Rainier behind them."
+    },
+    bestMonths: [7, 8, 9],
+    weatherNote: "Snow covers the Paradise meadows until about July. Wildflowers peak in late July and August.",
+    crowdNote: "Summer weekends are very busy, and Paradise parking fills early.",
+    mustSees: [
+      { name: "Paradise meadows", level: "easy", note: "Paved paths with close views of the mountain and wildflowers." },
+      { name: "Myrtle Falls", level: "easy", note: "A short, paved walk from Paradise to a waterfall with the mountain behind it." },
+      { name: "Christine Falls", level: "easy", note: "A waterfall framed by a stone bridge, seen from a roadside stop." },
+      { name: "Narada Falls", level: "moderate", note: "A short, steep path down to a big, misty waterfall." },
+      { name: "Skyline Trail", level: "hard", note: "A 5.5-mile loop above Paradise with snowfields and glacier views." }
+    ],
+    social: [
+      { name: "Reflection Lakes", level: "easy", why: "On a calm morning the mountain appears upside down in the water." },
+      { name: "Tipsoo Lake", level: "easy", why: "A small lake ringed with wildflowers, popular at sunrise." }
+    ],
+    airports: [
+      { label: "Nearest and major", code: "SEA", name: "Seattle-Tacoma International", drive: "about 2 hr 30 min", note: "" }
+    ],
+    driveTo: "Paradise",
+    goodToKnow: "No timed entry reservation is needed in 2026. In winter, every car must carry tire chains.",
+    officialUrl: "https://www.nps.gov/mora/index.htm",
+    lastChecked: "November 2026"
+  },
+  {
+    id: "cuyahoga-valley",
+    name: "Cuyahoga Valley",
+    states: ["Ohio"],
+    lat: 41.2808,
+    lng: -81.5678,
+    summary: "Waterfalls, forest trails and a scenic train between Cleveland and Akron.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Evrod.jpeg/1280px-Evrod.jpeg",
+      page: "https://commons.wikimedia.org/wiki/File:Evrod.jpeg",
+      credit: "Ytiugibma",
+      alt: "The red Everett Covered Bridge with snow on the ground around it."
+    },
+    bestMonths: [5, 6, 9, 10],
+    weatherNote: "Summers are warm and humid. Winters are cold and snowy, good for sledding.",
+    crowdNote: "Fall color weekends in October are busiest. Weekdays are quiet.",
+    mustSees: [
+      { name: "Brandywine Falls", level: "easy", note: "A boardwalk leads to a 60-foot waterfall. The lower viewpoint has stairs." },
+      { name: "Towpath Trail", level: "easy", note: "A flat path along the old Ohio & Erie Canal, great for bikes and strollers." },
+      { name: "Beaver Marsh", level: "easy", note: "A boardwalk on the Towpath where you can spot beavers, turtles and herons." },
+      { name: "Cuyahoga Valley Scenic Railroad", level: "easy", note: "Ride a train through the valley. Tickets are sold separately." },
+      { name: "The Ledges", level: "moderate", note: "A loop around mossy sandstone cliffs with small caves to peek into." }
+    ],
+    social: [
+      { name: "Everett Covered Bridge", level: "easy", why: "A red covered bridge that's popular in every season." },
+      { name: "Ledges Overlook at sunset", level: "moderate", why: "A rock ledge with a wide view over the forest, a favorite sunset spot." }
+    ],
+    airports: [
+      { label: "Nearest and major", code: "CLE", name: "Cleveland Hopkins International", drive: "about 35 min", note: "" },
+      { label: "Another option", code: "CAK", name: "Akron-Canton", drive: "about 40 min", note: "" }
+    ],
+    driveTo: "Boston Mill Visitor Center",
+    goodToKnow: "It's free to enter. Part of the Towpath Trail near Boston closed in fall 2026 for boardwalk repairs, so check that it has reopened.",
+    officialUrl: "https://www.nps.gov/cuva/index.htm",
     lastChecked: "November 2026"
   }
 ];

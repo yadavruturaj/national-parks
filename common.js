@@ -26,6 +26,8 @@ function monthList(numbers) {
 // A park photo that shows a friendly placeholder if the image cannot load.
 function parkPhoto(park, className = "") {
   const img = el("img", { src: park.photo.src, alt: park.photo.alt, class: className });
+  // Optional: which part of the photo to keep in view when it's cropped, for example "15% center".
+  if (park.photo.position) img.style.objectPosition = park.photo.position;
   img.addEventListener("error", () => {
     img.replaceWith(el("div", { class: `no-photo ${className}`, role: "img", "aria-label": park.photo.alt },
       "🏞️ Photo not available"));
