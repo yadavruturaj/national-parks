@@ -34,9 +34,17 @@ a:focus-visible, button:focus-visible, select:focus-visible { outline: 3px solid
 .legend-box h2 { margin: 0 0 4px; font-size: 1rem; }
 .legend-box ul { list-style: none; margin: 0; padding: 0; }
 
-.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 16px 0; }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 16px 0 0; }
 .controls label { font-weight: 600; }
-select { font: inherit; min-height: 44px; padding: 6px 10px; border: 1px solid #6b756e; border-radius: 8px; background: #fff; color: var(--ink); }
+.field { display: flex; align-items: center; gap: 8px; }
+select, button { font: inherit; min-height: 44px; padding: 6px 10px; border: 1px solid #6b756e; border-radius: 8px; background: #fff; color: var(--ink); }
+button { cursor: pointer; }
+.toggle { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 14px; border: 1px solid #6b756e; border-radius: 8px; background: #fff; cursor: pointer; }
+.toggle input { width: 20px; height: 20px; margin: 0; accent-color: var(--green); }
+.toggle:has(input:checked) { background: #dcf1e2; border-color: var(--green); }
+input:focus-visible { outline: 3px solid #d98200; outline-offset: 2px; }
+[hidden] { display: none; }
+.hint { color: var(--soft); font-size: .9rem; margin: 8px 0 16px; }
 
 #map { height: 320px; border-radius: 12px; border: 1px solid var(--line); background: #e6ecdf; z-index: 0; }
 

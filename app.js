@@ -1,4 +1,4 @@
-// Home page: state dropdown, map and park cards.
+// Home page: filters, map and park cards.
 
 const ALL_STATES = ["Alabama", "Alaska", "American Samoa", "Arizona", "Arkansas", "California",
   "Colorado", "Connecticut", "Delaware", "Florida", "Georgia", "Hawaii", "Idaho", "Illinois",
@@ -17,6 +17,9 @@ const STATES_WITH_PARKS = ["Alaska", "American Samoa", "Arizona", "Arkansas", "C
   "U.S. Virgin Islands", "Utah", "Virginia", "Washington", "West Virginia", "Wyoming"];
 
 const stateSelect = document.getElementById("state");
+const monthSelect = document.getElementById("month");
+const littleKids = document.getElementById("little-kids");
+const clearButton = document.getElementById("clear");
 const cards = document.getElementById("cards");
 const status = document.getElementById("status");
 
@@ -30,7 +33,8 @@ function setUpMap() {
     document.getElementById("map").textContent = "The map could not load. The park list below still works.";
     return;
   }
-  map = L.map("map", { scrollWheelZoom: false });
+  // zoomSnap allows in-between zoom levels, so the pins fill small screens better.
+  map = L.map("map", { scrollWheelZoom: false, zoomSnap: 0.25 });
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 17,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
@@ -43,7 +47,7 @@ function setUpMap() {
 // Zoom and move the map so every shown park is visible.
 function fitMap() {
   if (shownParks.length > 0) {
-    map.fitBounds(shownParks.map(p => [p.lat, p.lng]), { padding: [40, 40], maxZoom: 6 });
+    map.fitBounds(shownParks.map(p => [p.lat, p.lng]), { padding: [30, 45], maxZoom: 6 });
   } else {
     map.setView([39.5, -98.35], 3);
   }
@@ -80,24 +84,47 @@ function parkCard(park) {
       el("a", { class: "button", href: parkLink(park) }, `See ${park.name} details`)));
 }
 
-function statusMessage(state, count) {
+// A park is good for little kids when enough of its must sees are rated Easy.
+const EASY_NEEDED = 3;
+const goodForLittleKids = park =>
+  park.mustSees.filter(place => place.level === "easy").length >= EASY_NEEDED;
+
+function statusMessage(state, inState, count) {
   if (count > 0) return `Showing ${count} ${count === 1 ? "park" : "parks"}.`;
   if (state && !STATES_WITH_PARKS.includes(state)) {
     return `${state} has no national park. Try a neighboring state!`;
   }
-  return `We haven't added the parks in ${state} yet. They're coming soon.`;
+  if (state && inState === 0) {
+    return `We haven't added the parks in ${state} yet. They're coming soon.`;
+  }
+  return "No parks match these filters. Try changing or clearing one.";
 }
 
 function update() {
   const state = stateSelect.value;
-  const parks = PARKS.filter(p => !state || p.states.includes(state));
+  const month = Number(monthSelect.value); // 0 means any month
+  const inState = PARKS.filter(p => !state || p.states.includes(state));
+  const parks = inState.filter(p =>
+    (!month || p.bestMonths.includes(month)) &&
+    (!littleKids.checked || goodForLittleKids(p)));
   cards.replaceChildren(...parks.map(parkCard));
-  status.textContent = statusMessage(state, parks.length);
+  status.textContent = statusMessage(state, inState.length, parks.length);
+  clearButton.hidden = !state && !month && !littleKids.checked;
   showPins(parks);
 }
 
+function clearFilters() {
+  stateSelect.value = "";
+  monthSelect.value = "";
+  littleKids.checked = false;
+  update();
+  stateSelect.focus();
+}
+
 for (const name of ALL_STATES) stateSelect.append(el("option", { value: name }, name));
-stateSelect.addEventListener("change", update);
+MONTHS.forEach((name, index) => monthSelect.append(el("option", { value: index + 1 }, name)));
+for (const control of [stateSelect, monthSelect, littleKids]) control.addEventListener("change", update);
+clearButton.addEventListener("click", clearFilters);
 showLegend();
 setUpMap();
 update();

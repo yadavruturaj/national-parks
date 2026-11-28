@@ -22,12 +22,27 @@
       <ul id="legend"></ul>
     </section>
 
-    <section class="controls" aria-label="Choose parks">
-      <label for="state">State</label>
-      <select id="state">
-        <option value="">All states</option>
-      </select>
+    <section class="controls" aria-label="Filter parks">
+      <div class="field">
+        <label for="state">State</label>
+        <select id="state">
+          <option value="">All states</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="month">Visit in</label>
+        <select id="month">
+          <option value="">Any month</option>
+        </select>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="little-kids">
+        🟢 Good for little kids
+      </label>
+      <button type="button" id="clear" hidden>Clear filters</button>
     </section>
+    <p class="hint">"Good for little kids" means at least 3 must sees are rated Easy.
+      "Visit in" shows parks where that is one of the best months.</p>
 
     <div id="map" role="region" aria-label="Map of national parks"></div>
 
