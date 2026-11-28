@@ -35,6 +35,14 @@ function setUpMap() {
     document.getElementById("map").textContent = "The map could not load. The park list below still works.";
     return;
   }
+  // OpenStreetMap blocks map pictures for pages opened straight from a folder
+  // (their address starts with file://), so explain that instead of showing errors.
+  if (location.protocol === "file:") {
+    document.getElementById("map").textContent =
+      "The map only works when the site runs from a web address, such as http://localhost:5518. " +
+      "The park list below still works.";
+    return;
+  }
   // zoomSnap allows in-between zoom levels, so the pins fill small screens better.
   map = L.map("map", { scrollWheelZoom: false, zoomSnap: 0.25 });
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {

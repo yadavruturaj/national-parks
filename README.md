@@ -11,6 +11,12 @@ A phone-first website that helps families plan trips to US national parks.
 It starts with 8 parks: Yellowstone, Grand Canyon, Yosemite, Great Smoky Mountains,
 Zion, Acadia, Rocky Mountain and Everglades.
 
+## How to open it
+Open it from a web address, not by double-clicking `index.html`.
+OpenStreetMap blocks map pictures for pages opened straight from a folder (`file://`).
+- **On this computer:** start the `national-parks` preview server (`.claude/launch.json`), then go to http://localhost:5518
+- **Once published:** the GitHub Pages address works everywhere.
+
 ## Files
 | File | What it does |
 |---|---|
@@ -43,6 +49,7 @@ Use only public domain photos and credit them.
 - Photos: public domain images from Wikimedia Commons, credited on each park page
 
 ## Version history
+- **v0.4.1** Friendly map message when the page is opened straight from a folder
 - **v0.4** New look: photo headers, modern fonts and cards; kid ratings explained on hover or tap instead of a legend
 - **v0.3** Month and little-kid filters, better map fit on phones
 - **v0.2** All 8 parks and park detail pages
