@@ -1,0 +1,99 @@
+// Home page: state dropdown, map and park cards.
+
+const ALL_STATES = ["Alabama", "Alaska", "American Samoa", "Arizona", "Arkansas", "California",
+  "Colorado", "Connecticut", "Delaware", "Florida", "Georgia", "Hawaii", "Idaho", "Illinois",
+  "Indiana", "Iowa", "Kansas", "Kentucky", "Louisiana", "Maine", "Maryland", "Massachusetts",
+  "Michigan", "Minnesota", "Mississippi", "Missouri", "Montana", "Nebraska", "Nevada",
+  "New Hampshire", "New Jersey", "New Mexico", "New York", "North Carolina", "North Dakota",
+  "Ohio", "Oklahoma", "Oregon", "Pennsylvania", "Rhode Island", "South Carolina",
+  "South Dakota", "Tennessee", "Texas", "U.S. Virgin Islands", "Utah", "Vermont", "Virginia",
+  "Washington", "West Virginia", "Wisconsin", "Wyoming"];
+
+// States and territories that have at least one of the 63 national parks.
+const STATES_WITH_PARKS = ["Alaska", "American Samoa", "Arizona", "Arkansas", "California",
+  "Colorado", "Florida", "Hawaii", "Idaho", "Indiana", "Kentucky", "Maine", "Michigan",
+  "Minnesota", "Missouri", "Montana", "Nevada", "New Mexico", "North Carolina",
+  "North Dakota", "Ohio", "Oregon", "South Carolina", "South Dakota", "Tennessee", "Texas",
+  "U.S. Virgin Islands", "Utah", "Virginia", "Washington", "West Virginia", "Wyoming"];
+
+const stateSelect = document.getElementById("state");
+const cards = document.getElementById("cards");
+const status = document.getElementById("status");
+
+let map;
+let pins;
+let shownParks = [];
+
+function setUpMap() {
+  // If the map library did not load, the park list still works.
+  if (typeof L === "undefined") {
+    document.getElementById("map").textContent = "The map could not load. The park list below still works.";
+    return;
+  }
+  map = L.map("map", { scrollWheelZoom: false });
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 17,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(map);
+  pins = L.layerGroup().addTo(map);
+  // Zoom again if the map changes size, for example when a phone is rotated.
+  map.on("resize", fitMap);
+}
+
+// Zoom and move the map so every shown park is visible.
+function fitMap() {
+  if (shownParks.length > 0) {
+    map.fitBounds(shownParks.map(p => [p.lat, p.lng]), { padding: [40, 40], maxZoom: 6 });
+  } else {
+    map.setView([39.5, -98.35], 3);
+  }
+}
+
+function showPins(parks) {
+  if (!map) return;
+  pins.clearLayers();
+  for (const park of parks) {
+    const preview = el("div", { class: "preview" },
+      parkPhoto(park),
+      el("strong", {}, park.name),
+      el("span", {}, park.states.join(", ")),
+      el("span", {}, `Best: ${monthList(park.bestMonths)}`));
+    L.marker([park.lat, park.lng], { title: park.name, alt: park.name })
+      .bindPopup(preview, { minWidth: 200 })
+      .addTo(pins);
+  }
+  shownParks = parks;
+  fitMap();
+}
+
+function parkCard(park) {
+  return el("li", { class: "card" },
+    parkPhoto(park),
+    el("div", { class: "card-text" },
+      el("h2", {}, park.name),
+      el("p", { class: "states" }, park.states.join(", ")),
+      el("p", {}, park.summary),
+      el("p", {}, el("strong", {}, "Best months: "), monthList(park.bestMonths))));
+}
+
+function statusMessage(state, count) {
+  if (count > 0) return `Showing ${count} ${count === 1 ? "park" : "parks"}.`;
+  if (state && !STATES_WITH_PARKS.includes(state)) {
+    return `${state} has no national park. Try a neighboring state!`;
+  }
+  return `We haven't added the parks in ${state} yet. They're coming soon.`;
+}
+
+function update() {
+  const state = stateSelect.value;
+  const parks = PARKS.filter(p => !state || p.states.includes(state));
+  cards.replaceChildren(...parks.map(parkCard));
+  status.textContent = statusMessage(state, parks.length);
+  showPins(parks);
+}
+
+for (const name of ALL_STATES) stateSelect.append(el("option", { value: name }, name));
+stateSelect.addEventListener("change", update);
+showLegend();
+setUpMap();
+update();

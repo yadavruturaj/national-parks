@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>National Parks of the United States</title>
+  <meta name="description" content="Plan a family trip to US national parks: must-sees, kid ratings, best months and nearest airports.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏞️</text></svg>">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🏞️ National Parks of the United States</h1>
+    <p>Find a park your whole family will enjoy.</p>
+  </header>
+
+  <main>
+    <section class="legend-box" aria-labelledby="legend-title">
+      <h2 id="legend-title">Kid ratings</h2>
+      <ul id="legend"></ul>
+    </section>
+
+    <section class="controls" aria-label="Choose parks">
+      <label for="state">State</label>
+      <select id="state">
+        <option value="">All states</option>
+      </select>
+    </section>
+
+    <div id="map" role="region" aria-label="Map of national parks"></div>
+
+    <p id="status" aria-live="polite"></p>
+    <ul id="cards" class="cards"></ul>
+  </main>
+
+  <footer>
+    <p>Details can change. Always check the official National Park Service page before you travel.</p>
+    <p>Photos are public domain, from Wikimedia Commons.</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="parks.js"></script>
+  <script src="common.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
