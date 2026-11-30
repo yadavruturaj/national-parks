@@ -10,9 +10,12 @@ A phone-first website that helps families plan trips to US national parks.
 - A page for each park: must sees with kid ratings, popular photo spots,
   best months, airports with driving times, and the official park link
 
-It has 16 parks so far: Yellowstone, Grand Canyon, Yosemite, Great Smoky Mountains,
+It has 24 of the 63 parks so far: Yellowstone, Grand Canyon, Yosemite, Great Smoky Mountains,
 Zion, Acadia, Rocky Mountain, Everglades, Grand Teton, Joshua Tree, Olympic, Glacier,
-Bryce Canyon, Arches, Mount Rainier and Cuyahoga Valley.
+Bryce Canyon, Arches, Mount Rainier, Cuyahoga Valley, Indiana Dunes, Hot Springs, Shenandoah,
+Hawaiʻi Volcanoes, Death Valley, Sequoia, Capitol Reef and Badlands.
+
+The map focuses on the lower 48 states. Zoom out, or pick Hawaii in the state filter, to see Hawaiʻi.
 
 ## How to open it
 Open it from a web address, not by double-clicking `index.html`.
@@ -44,7 +47,9 @@ to choose which part stays in view.
 ## About the information (November 2026)
 - **Checked by web search:** several closures and reservation rules
   (Yellowstone, Grand Canyon North Rim, Yosemite, Laurel Falls, Acadia, Rocky Mountain,
-  Arches, Glacier, Mount Rainier, Grand Teton construction, Joshua Tree, Cuyahoga Valley).
+  Arches, Glacier, Mount Rainier, Grand Teton construction, Joshua Tree, Cuyahoga Valley,
+  Indiana Dunes, Shenandoah, Hawaiʻi Volcanoes, Death Valley, Sequoia, Capitol Reef, Badlands,
+  Hot Springs).
 - **Driving times:** typical times without traffic, rounded. The OSRM route service was tried first,
   but it overestimated by about a third (for example, Las Vegas to Zion as 3 hr 47 min instead of
   about 2 hr 45 min), so its numbers are not used.
@@ -57,6 +62,7 @@ to choose which part stays in view.
 - Photos: public domain images from Wikimedia Commons, credited on each park page
 
 ## Version history
+- **v0.6** 8 more parks (24 in all), map focuses on the lower 48 states with a note about Hawaiʻi
 - **v0.5** 8 more parks (16 in all), more realistic airport driving times, photo crop setting
 - **v0.4.1** Friendly map message when the page is opened straight from a folder
 - **v0.4** New look: photo headers, modern fonts and cards; kid ratings explained on hover or tap instead of a legend

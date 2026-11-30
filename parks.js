@@ -571,5 +571,291 @@ const PARKS = [
     goodToKnow: "It's free to enter. Part of the Towpath Trail near Boston closed in fall 2026 for boardwalk repairs, so check that it has reopened.",
     officialUrl: "https://www.nps.gov/cuva/index.htm",
     lastChecked: "November 2026"
+  },
+  {
+    id: "indiana-dunes",
+    name: "Indiana Dunes",
+    states: ["Indiana"],
+    lat: 41.6533,
+    lng: -87.0524,
+    summary: "Sandy beaches and tall dunes on Lake Michigan, about an hour from Chicago.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Gfp-indiana-dunes-national-lakeshore-lake-michigan-lakeshore.jpg/1280px-Gfp-indiana-dunes-national-lakeshore-lake-michigan-lakeshore.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Gfp-indiana-dunes-national-lakeshore-lake-michigan-lakeshore.jpg",
+      credit: "Yinan Chen",
+      alt: "A wide sandy beach on blue Lake Michigan, with grassy dunes on the left."
+    },
+    bestMonths: [6, 7, 8, 9],
+    weatherNote: "Summer is beach season, and the lake is warmest in August. Winters are cold and windy.",
+    crowdNote: "Summer weekends are very busy, and beach parking fills by late morning.",
+    mustSees: [
+      { name: "West Beach", level: "easy", note: "A wide beach with a bathhouse, picnic areas and boardwalks." },
+      { name: "Mount Baldy Beach", level: "easy", note: "A beach below a big moving dune. The dune itself is closed, so stay on marked paths." },
+      { name: "Paul H. Douglas Center", level: "easy", note: "A small nature center with hands-on exhibits, great for younger kids." },
+      { name: "Indiana Dunes Visitor Center", level: "easy", note: "Start here for maps, a short film and junior ranger books." },
+      { name: "Cowles Bog Trail", level: "moderate", note: "Wetlands, forest and steep dunes on the way to a quiet beach." }
+    ],
+    social: [
+      { name: "Dune Succession Trail lookout", level: "moderate", why: "About 250 stairs lead to a view over the dunes and the lake." },
+      { name: "Chicago skyline across the lake", level: "easy", why: "On clear days, Chicago's towers rise over the water from the western beaches." }
+    ],
+    airports: [
+      { label: "Nearest", code: "MDW", name: "Chicago Midway International", drive: "about 1 hr", note: "" },
+      { label: "Major", code: "ORD", name: "Chicago O'Hare International", drive: "about 1 hr 15 min", note: "Chicago traffic can add a lot of time." }
+    ],
+    driveTo: "Indiana Dunes Visitor Center",
+    goodToKnow: "Mount Baldy's beach reopened in June 2026, but the top and face of the dune stay closed because the sand can collapse.",
+    officialUrl: "https://www.nps.gov/indu/index.htm",
+    lastChecked: "November 2026"
+  },
+  {
+    id: "hot-springs",
+    name: "Hot Springs",
+    states: ["Arkansas"],
+    lat: 34.5217,
+    lng: -93.0424,
+    summary: "Grand old bathhouses, steaming springs and forest trails right in a city.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Hot_Springs_National_Park_HOSP1850.jpg/1280px-Hot_Springs_National_Park_HOSP1850.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Hot_Springs_National_Park_HOSP1850.jpg",
+      credit: "National Park Service Digital Image Archives",
+      alt: "Central Avenue in Hot Springs, with historic buildings and a large hotel against wooded hills."
+    },
+    bestMonths: [3, 4, 5, 10, 11],
+    weatherNote: "Summers are hot and humid. Spring brings blooming dogwoods, and fall has colorful leaves.",
+    crowdNote: "Spring and fall weekends are busiest. Weekdays are calm.",
+    mustSees: [
+      { name: "Bathhouse Row", level: "easy", note: "A row of grand old bathhouses along a flat, paved sidewalk." },
+      { name: "Fordyce Bathhouse Visitor Center", level: "easy", note: "A free museum inside a restored bathhouse, with old tubs and gym equipment." },
+      { name: "Grand Promenade", level: "easy", note: "A wide brick path behind Bathhouse Row, good for strollers." },
+      { name: "Spring water fountains", level: "easy", note: "Fill your water bottles with free spring water, warm or cooled." },
+      { name: "Hot Springs Mountain Tower", level: "easy", note: "An elevator ride to the top of a 216-foot tower with mountain views. Tickets required." }
+    ],
+    social: [
+      { name: "Hot Water Cascade", level: "easy", why: "Steaming water tumbles down a rocky hillside next to Bathhouse Row." },
+      { name: "Buckstaff Bathhouse", level: "easy", why: "A traditional thermal bath in a bathhouse open since 1912. Book ahead." }
+    ],
+    airports: [
+      { label: "Nearest", code: "LIT", name: "Clinton National Airport, Little Rock", drive: "about 1 hr", note: "" },
+      { label: "Major", code: "DFW", name: "Dallas Fort Worth International", drive: "about 4 hr 30 min", note: "" }
+    ],
+    driveTo: "Bathhouse Row",
+    goodToKnow: "The park is in downtown Hot Springs, so restaurants and shops are a short walk away. Bath services cost extra.",
+    officialUrl: "https://www.nps.gov/hosp/index.htm",
+    lastChecked: "November 2026"
+  },
+  {
+    id: "shenandoah",
+    name: "Shenandoah",
+    states: ["Virginia"],
+    lat: 38.4755,
+    lng: -78.4535,
+    summary: "A long mountain road with overlooks, waterfalls and deer, close to Washington, D.C.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Naked_Creek_Overlook%2C_October_6.jpg/1280px-Naked_Creek_Overlook%2C_October_6.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Naked_Creek_Overlook,_October_6.jpg",
+      credit: "Shenandoah National Park, National Park Service",
+      alt: "Big trees with yellow and green fall leaves beside a stone wall at a Skyline Drive overlook."
+    },
+    bestMonths: [5, 6, 9, 10],
+    weatherNote: "Fall colors usually peak in mid to late October. Skyline Drive can close in bad winter weather or high winds.",
+    crowdNote: "October weekends are very crowded, with long entrance lines. Go on a weekday if you can.",
+    mustSees: [
+      { name: "Skyline Drive", level: "easy", note: "A 105-mile scenic road with about 70 overlooks. The speed limit is 35 mph." },
+      { name: "Big Meadows", level: "easy", note: "An open meadow where deer graze, especially in the evening." },
+      { name: "Limberlost Trail", level: "easy", note: "A flat, accessible 1.3-mile loop through the woods." },
+      { name: "Stony Man Trail", level: "moderate", note: "About 1.6 miles round trip to a rocky summit with big valley views." },
+      { name: "Dark Hollow Falls", level: "moderate", note: "A short but steep trail to a waterfall. The walk back up is the hard part." }
+    ],
+    social: [
+      { name: "Old Rag Mountain", level: "hard", why: "A rock-scramble hike to a huge view, one of the most famous hikes in the East." },
+      { name: "Hawksbill Summit at sunset", level: "moderate", why: "The park's highest point, with views in every direction." }
+    ],
+    airports: [
+      { label: "Nearest and major", code: "IAD", name: "Washington Dulles International", drive: "about 1 hr 15 min", note: "Charlottesville (CHO) is closer to the park's south end." }
+    ],
+    driveTo: "the north entrance at Front Royal",
+    goodToKnow: "Old Rag needs a day-use ticket from March 1 to November 30. Check recreation.gov before you go.",
+    officialUrl: "https://www.nps.gov/shen/index.htm",
+    lastChecked: "November 2026"
+  },
+  {
+    id: "hawaii-volcanoes",
+    name: "Hawaiʻi Volcanoes",
+    states: ["Hawaii"],
+    lat: 19.4194,
+    lng: -155.2885,
+    summary: "Active volcanoes, steaming vents and black lava fields on the Big Island.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Pahoeoe_fountain_edit2.jpg/1280px-Pahoeoe_fountain_edit2.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Pahoeoe_fountain_edit2.jpg",
+      credit: "J.D. Griggs, U.S. Geological Survey",
+      alt: "A fountain of glowing red lava arching over a black lava field.",
+      position: "20% center"
+    },
+    bestMonths: [4, 5, 6, 9, 10],
+    weatherNote: "The summit is about 4,000 feet high, so it's often cool and rainy. Bring a jacket.",
+    crowdNote: "Winter and summer holidays are busiest. Eruption viewpoints get crowded after dark.",
+    mustSees: [
+      { name: "Kīlauea summit overlooks", level: "easy", note: "Paved viewpoints over the summit crater. Some close when the volcano is active." },
+      { name: "Steam Vents", level: "easy", note: "Steam rises from cracks in the ground, right next to a parking area." },
+      { name: "Nāhuku (Thurston Lava Tube)", level: "easy", note: "A short walk through a lit lava cave in a rain forest. There are some stairs." },
+      { name: "Chain of Craters Road", level: "easy", note: "Drive down to the ocean past craters and old lava flows." },
+      { name: "Kīlauea Iki Trail", level: "moderate", note: "A 4-mile loop down through rain forest and across a crater floor that was a lava lake in 1959." }
+    ],
+    social: [
+      { name: "Lava glow at night", level: "easy", why: "When Kīlauea is erupting, the red glow from the crater rim after dark is unforgettable." },
+      { name: "Hōlei Sea Arch", level: "easy", why: "A rock arch carved by waves at the end of Chain of Craters Road." }
+    ],
+    airports: [
+      { label: "Nearest", code: "ITO", name: "Hilo International", drive: "about 45 min", note: "" },
+      { label: "Another option", code: "KOA", name: "Kona International", drive: "about 2 hr 15 min", note: "Kona has more flights from the mainland." }
+    ],
+    driveTo: "Kīlauea Visitor Center",
+    goodToKnow: "Kīlauea's activity changes quickly, and viewpoints can close because of volcanic gas or falling ash. Check the park's eruption page on the day you go.",
+    officialUrl: "https://www.nps.gov/havo/index.htm",
+    lastChecked: "November 2026"
+  },
+  {
+    id: "death-valley",
+    name: "Death Valley",
+    states: ["California", "Nevada"],
+    lat: 36.5054,
+    lng: -117.0794,
+    summary: "The hottest, lowest and driest park, with salt flats, sand dunes and colorful hills.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Telescope_Peak_is_reflected_in_a_shallow_pool_in_Badwater_Basin_following_rains._%28198717b7-3110-474a-a060-1a19606d47a4%29.jpg/1280px-Telescope_Peak_is_reflected_in_a_shallow_pool_in_Badwater_Basin_following_rains._%28198717b7-3110-474a-a060-1a19606d47a4%29.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Telescope_Peak_is_reflected_in_a_shallow_pool_in_Badwater_Basin_following_rains._(198717b7-3110-474a-a060-1a19606d47a4).jpg",
+      credit: "National Park Service",
+      alt: "Snowy mountains reflected in a shallow pool on the Badwater Basin salt flat."
+    },
+    bestMonths: [11, 12, 1, 2, 3],
+    weatherNote: "Summer is extremely hot, often over 115°F. November to March is mild and pleasant.",
+    crowdNote: "Spring break and winter holidays are busiest, and wildflower springs bring big crowds.",
+    mustSees: [
+      { name: "Badwater Basin", level: "easy", note: "Walk onto a giant salt flat, 282 feet below sea level." },
+      { name: "Zabriskie Point", level: "easy", note: "A short, steep paved walk to a view of golden, wrinkled hills." },
+      { name: "Mesquite Flat Sand Dunes", level: "easy", note: "Run and roll on soft dunes. Go early, before the sand gets hot." },
+      { name: "Furnace Creek Visitor Center", level: "easy", note: "See the big thermometer and learn how animals survive the heat." },
+      { name: "Golden Canyon", level: "moderate", note: "A walk up a canyon between golden walls. There's no shade, so go early." }
+    ],
+    social: [
+      { name: "Dante's View", level: "easy", why: "Look a mile straight down onto Badwater Basin from a mountaintop overlook." },
+      { name: "Artists Palette", level: "easy", why: "Hills streaked with pink, green and purple on the one-way Artists Drive." }
+    ],
+    airports: [
+      { label: "Nearest and major", code: "LAS", name: "Las Vegas Harry Reid International", drive: "about 2 hr 15 min", note: "Fill up on gas before you go. Stations in the park are few and expensive." }
+    ],
+    driveTo: "Furnace Creek",
+    goodToKnow: "Flash floods can damage roads. Titus Canyon Road is closed for repairs until about May 2027. Carry plenty of water, even in winter.",
+    officialUrl: "https://www.nps.gov/deva/index.htm",
+    lastChecked: "November 2026"
+  },
+  {
+    id: "sequoia",
+    name: "Sequoia",
+    states: ["California"],
+    lat: 36.4864,
+    lng: -118.5658,
+    summary: "Home of the General Sherman Tree, the biggest tree on Earth by volume.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/SEQU_210603_SAT_006_Deer_in_Sequoias.jpg_%2892174b71-7af1-49fa-8161-27205cccbcbc%29.jpg/1280px-SEQU_210603_SAT_006_Deer_in_Sequoias.jpg_%2892174b71-7af1-49fa-8161-27205cccbcbc%29.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:SEQU_210603_SAT_006_Deer_in_Sequoias.jpg_(92174b71-7af1-49fa-8161-27205cccbcbc).jpg",
+      credit: "National Park Service",
+      alt: "Huge reddish sequoia trunks in a green forest, with a deer among them."
+    },
+    bestMonths: [6, 7, 8, 9, 10],
+    weatherNote: "Snow is common in the Giant Forest from about November to April, and tire chains may be needed.",
+    crowdNote: "Summer weekends are busiest. Parking near the General Sherman Tree fills early.",
+    mustSees: [
+      { name: "General Sherman Tree", level: "easy", note: "A paved path to the biggest tree on Earth. The path from the main lot is steep on the way back." },
+      { name: "Big Trees Trail", level: "easy", note: "A flat, paved 1-mile loop around a meadow ringed by giant sequoias." },
+      { name: "Tunnel Log", level: "easy", note: "Drive or walk through a tunnel cut in a fallen sequoia." },
+      { name: "Congress Trail", level: "moderate", note: "A paved 2-mile loop with some hills, past groups of giant trees." },
+      { name: "Moro Rock", level: "moderate", note: "Climb about 350 steps to the top of a granite dome. Railings help, but it's high." }
+    ],
+    social: [
+      { name: "Crescent Meadow", level: "easy", why: "A bright green meadow ringed by giant trees, which John Muir called the gem of the Sierra." },
+      { name: "Tharp's Log", level: "easy", why: "A tiny cabin built inside a hollow fallen sequoia." }
+    ],
+    airports: [
+      { label: "Nearest", code: "FAT", name: "Fresno Yosemite International", drive: "about 2 hr", note: "" },
+      { label: "Major", code: "LAX", name: "Los Angeles International", drive: "about 4 hr", note: "Often longer in Los Angeles traffic." }
+    ],
+    driveTo: "the General Sherman Tree",
+    goodToKnow: "In summer, the road to Moro Rock and Tunnel Log is closed to cars on weekends and holidays, so ride the free shuttle. Vehicles over 22 feet are limited on some roads.",
+    officialUrl: "https://www.nps.gov/seki/index.htm",
+    lastChecked: "November 2026"
+  },
+  {
+    id: "capitol-reef",
+    name: "Capitol Reef",
+    states: ["Utah"],
+    lat: 38.0877,
+    lng: -111.1355,
+    summary: "Colorful cliffs, stone arches and historic orchards where you can pick fruit.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Capitol_Reef_National_Park_CARE4486.jpg/1280px-Capitol_Reef_National_Park_CARE4486.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Capitol_Reef_National_Park_CARE4486.jpg",
+      credit: "National Park Service Digital Image Archives",
+      alt: "Tall red and tan sandstone cliffs above a dry wash dotted with green shrubs."
+    },
+    bestMonths: [4, 5, 9, 10],
+    weatherNote: "Summer is hot, with afternoon storms that can cause flash floods. Winter is cold but quiet.",
+    crowdNote: "Spring and fall are busiest. Hickman Bridge parking fills by mid-morning.",
+    mustSees: [
+      { name: "Fruita orchards", level: "easy", note: "Historic orchards where you can pick fruit in season for a small fee." },
+      { name: "Gifford Homestead", level: "easy", note: "An old farmhouse that sells homemade pies, a family favorite." },
+      { name: "Petroglyph boardwalk", level: "easy", note: "A short boardwalk to ancient rock carvings along Highway 24." },
+      { name: "Capitol Gorge", level: "easy", note: "Drive the Scenic Drive, then walk a flat canyon to pioneers' names carved in the walls." },
+      { name: "Hickman Bridge", level: "moderate", note: "About 1.8 miles round trip, with some climbing, to a big natural bridge." }
+    ],
+    social: [
+      { name: "Cassidy Arch", level: "hard", why: "A steep hike that ends with you standing right on top of a huge arch." },
+      { name: "Panorama Point", level: "easy", why: "Wide canyon views by day and some of the darkest, starriest skies anywhere at night." }
+    ],
+    airports: [
+      { label: "Nearest", code: "CNY", name: "Canyonlands Regional, Moab", drive: "about 2 hr 15 min", note: "Small airport with few flights." },
+      { label: "Major", code: "SLC", name: "Salt Lake City International", drive: "about 3 hr 30 min", note: "" }
+    ],
+    driveTo: "Capitol Reef Visitor Center",
+    goodToKnow: "Gifford Homestead pies often sell out by early afternoon. Stay out of narrow canyons when storms are forecast.",
+    officialUrl: "https://www.nps.gov/care/index.htm",
+    lastChecked: "November 2026"
+  },
+  {
+    id: "badlands",
+    name: "Badlands",
+    states: ["South Dakota"],
+    lat: 43.8554,
+    lng: -102.3397,
+    summary: "Striped, jagged rock formations, fossils and prairie full of bison and prairie dogs.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Badlands_National_Park_at_low_light.jpg/1280px-Badlands_National_Park_at_low_light.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Badlands_National_Park_at_low_light.jpg",
+      credit: "National Park Service",
+      alt: "Layered tan and pink badland formations at dusk above a green grassy slope."
+    },
+    bestMonths: [5, 6, 9, 10],
+    weatherNote: "Summers are hot, with sudden thunderstorms. Winters are cold and windy.",
+    crowdNote: "Summer is busiest, when many families combine it with Mount Rushmore.",
+    mustSees: [
+      { name: "Badlands Loop Road", level: "easy", note: "A 39-mile scenic drive with many overlooks." },
+      { name: "Fossil Exhibit Trail", level: "easy", note: "A short, flat boardwalk with fossil copies you can touch." },
+      { name: "Door and Window Trails", level: "easy", note: "Short boardwalks to openings in the badlands wall." },
+      { name: "Roberts Prairie Dog Town", level: "easy", note: "Watch hundreds of prairie dogs pop in and out of their burrows." },
+      { name: "Notch Trail", level: "hard", note: "Climb a log ladder up a cliff to a big view. Not for anyone afraid of heights." }
+    ],
+    social: [
+      { name: "Yellow Mounds Overlook", level: "easy", why: "Bright yellow and red hills that look painted." },
+      { name: "Pinnacles Overlook at sunset", level: "easy", why: "Sharp spires that glow orange in the evening light." }
+    ],
+    airports: [
+      { label: "Nearest", code: "RAP", name: "Rapid City Regional", drive: "about 1 hr 15 min", note: "Mount Rushmore is also about an hour from Rapid City." }
+    ],
+    driveTo: "Ben Reifel Visitor Center",
+    goodToKnow: "The rock crumbles easily, so stay back from edges. Never walk up to bison. The Notch Trail closed in late August 2026 for ladder repairs, so check that it has reopened.",
+    officialUrl: "https://www.nps.gov/badl/index.htm",
+    lastChecked: "November 2026"
   }
 ];

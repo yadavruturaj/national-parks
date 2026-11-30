@@ -54,10 +54,16 @@ function setUpMap() {
   map.on("resize", fitMap);
 }
 
-// Zoom and move the map so every shown park is visible.
+// Parks in the lower 48 states. Hawaii (and later Alaska) are far away, and fitting
+// them in would zoom the map out so much that the mainland pins pile up.
+const inLower48 = park => park.lng > -130 && park.lat > 24 && park.lat < 50;
+
+// Zoom and move the map so the shown parks are visible.
 function fitMap() {
   if (shownParks.length > 0) {
-    map.fitBounds(shownParks.map(p => [p.lat, p.lng]), { padding: [30, 45], maxZoom: 6 });
+    const mainland = shownParks.filter(inLower48);
+    const focus = mainland.length > 0 ? mainland : shownParks;
+    map.fitBounds(focus.map(p => [p.lat, p.lng]), { padding: [30, 45], maxZoom: 6 });
   } else {
     map.setView([39.5, -98.35], 3);
   }
@@ -102,8 +108,14 @@ const EASY_NEEDED = 3;
 const goodForLittleKids = park =>
   park.mustSees.filter(place => place.level === "easy").length >= EASY_NEEDED;
 
-function statusMessage(state, inState, count) {
-  if (count > 0) return `Showing ${count} ${count === 1 ? "park" : "parks"}`;
+function statusMessage(state, inState, parks) {
+  const count = parks.length;
+  if (count > 0) {
+    const message = `Showing ${count} ${count === 1 ? "park" : "parks"}`;
+    // Tell people when some pins are outside the map view.
+    const offMap = parks.some(p => !inLower48(p)) && parks.some(inLower48);
+    return offMap ? `${message} · zoom out to see Hawaiʻi` : message;
+  }
   if (state && !STATES_WITH_PARKS.includes(state)) {
     return `${state} has no national park. Try a neighboring state!`;
   }
@@ -121,7 +133,7 @@ function update() {
     (!month || p.bestMonths.includes(month)) &&
     (!littleKids.checked || goodForLittleKids(p)));
   cards.replaceChildren(...parks.map(parkCard));
-  status.textContent = statusMessage(state, inState.length, parks.length);
+  status.textContent = statusMessage(state, inState.length, parks);
   clearButton.hidden = !state && !month && !littleKids.checked;
   showPins(parks);
 }
