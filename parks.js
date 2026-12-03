@@ -1213,5 +1213,362 @@ const PARKS = [
     goodToKnow: "The park has two districts on opposite sides of Tucson, about an hour apart. Keep kids away from cholla cactus: its spines grab onto clothes and skin.",
     officialUrl: "https://www.nps.gov/sagu/index.htm",
     lastChecked: "December 2026"
+  },
+  {
+    id: "petrified-forest",
+    name: "Petrified Forest",
+    states: ["Arizona"],
+    lat: 34.91,
+    lng: -109.8068,
+    summary: "Colorful logs turned to stone, painted desert hills and ancient rock art.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Petrified_Forest_National_Park_PEFO2102.jpg/1280px-Petrified_Forest_National_Park_PEFO2102.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Petrified_Forest_National_Park_PEFO2102.jpg",
+      credit: "National Park Service Digital Image Archives",
+      alt: "Colorful layered desert hills with yellow shrubs in front."
+    },
+    bestMonths: [3, 4, 5, 9, 10, 11],
+    weatherNote: "Summers are hot with afternoon storms. Winters are cold and windy.",
+    crowdNote: "Rarely crowded. Many families drive through in a few hours.",
+    mustSees: [
+      { name: "Giant Logs Trail", level: "easy", note: "A short loop behind the visitor center with some of the biggest stone logs." },
+      { name: "Crystal Forest", level: "easy", note: "A paved loop among sparkling pieces of petrified wood." },
+      { name: "Newspaper Rock", level: "easy", note: "Hundreds of ancient rock carvings, seen from an overlook. Binoculars help." },
+      { name: "Painted Desert Inn", level: "easy", note: "A historic building with views over the colorful desert." },
+      { name: "Blue Mesa", level: "moderate", note: "A 1-mile paved loop that drops steeply into blue and purple badlands." }
+    ],
+    social: [
+      { name: "Agate Bridge", level: "easy", why: "A stone log stretching across a small gully like a bridge." },
+      { name: "Route 66 car", level: "easy", why: "A rusty 1932 Studebaker marks where Route 66 once crossed the park." }
+    ],
+    airports: [
+      { label: "Nearest", code: "FLG", name: "Flagstaff Pulliam", drive: "about 2 hr", note: "" },
+      { label: "Major", code: "PHX", name: "Phoenix Sky Harbor", drive: "about 3 hr 30 min", note: "" }
+    ],
+    driveTo: "Painted Desert Visitor Center",
+    goodToKnow: "Taking even a tiny piece of petrified wood is against the law. Shops outside the park sell pieces collected on private land.",
+    officialUrl: "https://www.nps.gov/pefo/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "carlsbad-caverns",
+    name: "Carlsbad Caverns",
+    states: ["New Mexico"],
+    lat: 32.1479,
+    lng: -104.5567,
+    summary: "A gigantic underground cave full of stone formations, plus a summer bat flight.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Carlsbad_Caverns_National_Park_P1012870.jpg/1280px-Carlsbad_Caverns_National_Park_P1012870.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Carlsbad_Caverns_National_Park_P1012870.jpg",
+      credit: "National Park Service Digital Image Archives",
+      alt: "Golden-lit stone columns and formations inside a huge cave."
+    },
+    bestMonths: [3, 4, 5, 9, 10, 11],
+    weatherNote: "The cave stays about 56°F all year. Above ground, summers are hot.",
+    crowdNote: "Summer weekends and holidays are busiest, with long lines for the elevator out.",
+    mustSees: [
+      { name: "Big Room Trail", level: "easy", note: "A mostly flat 1.25-mile loop through the largest cave room in North America. Take the elevator down." },
+      { name: "Bat Flight Program", level: "easy", note: "From late May to October, watch thousands of bats spiral out of the cave at dusk." },
+      { name: "Walnut Canyon Desert Drive", level: "easy", note: "A gravel scenic drive through the desert above the cave." },
+      { name: "Natural Entrance Trail", level: "moderate", note: "Walk down into the cave through its huge mouth. Steep, but paved." },
+      { name: "King's Palace tour", level: "moderate", note: "A ranger-led tour through richly decorated rooms. Book ahead." }
+    ],
+    social: [
+      { name: "Rock of Ages", level: "easy", why: "A giant stone formation on the Big Room loop." },
+      { name: "Hall of Giants", level: "easy", why: "Towering stone columns that make people look tiny." }
+    ],
+    airports: [
+      { label: "Nearest and major", code: "ELP", name: "El Paso International", drive: "about 2 hr 30 min", note: "" }
+    ],
+    driveTo: "Carlsbad Caverns Visitor Center",
+    goodToKnow: "Reserve a timed entry ticket at recreation.gov: it's strongly recommended and may be required on busy days. Guadalupe Mountains is only about 45 minutes away.",
+    officialUrl: "https://www.nps.gov/cave/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "white-sands",
+    name: "White Sands",
+    states: ["New Mexico"],
+    lat: 32.7872,
+    lng: -106.3257,
+    summary: "Rolling dunes of soft white gypsum sand that kids can sled down.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Gypsum_dunes_below_the_mountains%2C_White_Sands_National_Park%2C_New_Mexico.jpg/1280px-Gypsum_dunes_below_the_mountains%2C_White_Sands_National_Park%2C_New_Mexico.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Gypsum_dunes_below_the_mountains,_White_Sands_National_Park,_New_Mexico.jpg",
+      credit: "Z3lvs",
+      alt: "White gypsum sand dunes below distant mountains under a cloudy sky."
+    },
+    bestMonths: [3, 4, 5, 9, 10, 11],
+    weatherNote: "Summers are hot, though the white sand stays cooler than you'd expect. Winter mornings are cold.",
+    crowdNote: "Spring and fall weekends are busy.",
+    mustSees: [
+      { name: "Dune sledding", level: "easy", note: "Buy a plastic sled at the gift shop and slide down the dunes. Waxed sleds go fastest." },
+      { name: "Dunes Drive", level: "easy", note: "An 8-mile road into the heart of the dunes." },
+      { name: "Interdune Boardwalk", level: "easy", note: "A 0.4-mile accessible boardwalk with signs about desert life." },
+      { name: "Playa Trail", level: "easy", note: "A short, flat trail to a dry lake bed." },
+      { name: "Alkali Flat Trail", level: "hard", note: "A 5-mile loop over steep dunes with no shade. Bring lots of water." }
+    ],
+    social: [
+      { name: "Sunset on the dunes", level: "easy", why: "The white sand turns pink and gold as the sun goes down." },
+      { name: "Dune Life Nature Trail", level: "moderate", why: "A 1-mile loop over the dunes, looking for animal tracks." }
+    ],
+    airports: [
+      { label: "Nearest and major", code: "ELP", name: "El Paso International", drive: "about 1 hr 30 min", note: "" }
+    ],
+    driveTo: "White Sands Visitor Center",
+    goodToKnow: "Missile tests at the nearby range can close the park and Highway 70 for up to 3 hours. Check the park's alerts the day before.",
+    officialUrl: "https://www.nps.gov/whsa/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "big-bend",
+    name: "Big Bend",
+    states: ["Texas"],
+    lat: 29.2498,
+    lng: -103.2502,
+    summary: "Desert, mountains and the Rio Grande in one remote, starry park.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Big_Bend_National_Park_PB112599.jpg/1280px-Big_Bend_National_Park_PB112599.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Big_Bend_National_Park_PB112599.jpg",
+      credit: "National Park Service Digital Image Archives",
+      alt: "Rugged desert mountains under a blue sky."
+    },
+    bestMonths: [1, 2, 3, 4, 11, 12],
+    weatherNote: "Summers are extremely hot, often over 100°F along the river. Winter is mild.",
+    crowdNote: "Spring break and Thanksgiving are very busy, and lodging books up months ahead.",
+    mustSees: [
+      { name: "Window View Trail", level: "easy", note: "A short paved loop in the Chisos Basin with a famous sunset view." },
+      { name: "Ross Maxwell Scenic Drive", level: "easy", note: "A 30-mile drive past colorful rocks and viewpoints." },
+      { name: "Hot Springs Historic Trail", level: "easy", note: "A short walk to a warm spring at the river's edge." },
+      { name: "Santa Elena Canyon Trail", level: "moderate", note: "A 1.7-mile round trip into a canyon with 1,500-foot walls. You may need to wade a creek." },
+      { name: "Boquillas Canyon Trail", level: "moderate", note: "A 1.4-mile round trip to where the Rio Grande enters a canyon." }
+    ],
+    social: [
+      { name: "Balanced Rock", level: "moderate", why: "A huge boulder wedged between two rocks, on a 2.2-mile round trip hike." },
+      { name: "Lost Mine Trail", level: "hard", why: "A 4.8-mile round trip to sweeping views of the Chisos Mountains." }
+    ],
+    airports: [
+      { label: "Nearest", code: "MAF", name: "Midland International", drive: "about 3 hr 45 min", note: "" },
+      { label: "Another option", code: "ELP", name: "El Paso International", drive: "about 4 hr 30 min", note: "" }
+    ],
+    driveTo: "Panther Junction Visitor Center",
+    goodToKnow: "It's very remote, so fill up on gas whenever you can and carry extra water. A planned Chisos Basin closure for 2026 was put on hold, so check current conditions.",
+    officialUrl: "https://www.nps.gov/bibe/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "guadalupe-mountains",
+    name: "Guadalupe Mountains",
+    states: ["Texas"],
+    lat: 31.8913,
+    lng: -104.8605,
+    summary: "The highest mountains in Texas, desert springs and fall colors in a hidden canyon.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Guadalupe_Mountains_National_Park_P1012847.jpg/1280px-Guadalupe_Mountains_National_Park_P1012847.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Guadalupe_Mountains_National_Park_P1012847.jpg",
+      credit: "National Park Service Digital Image Archives",
+      alt: "Rocky desert mountains with a bare tree in front."
+    },
+    bestMonths: [3, 4, 10, 11],
+    weatherNote: "Winds can be very strong, especially in spring. Summers are hot.",
+    crowdNote: "Quiet most of the year. McKittrick Canyon gets busy on fall color weekends.",
+    mustSees: [
+      { name: "Pine Springs Visitor Center", level: "easy", note: "Exhibits and the starting point for most trails." },
+      { name: "Manzanita Spring", level: "easy", note: "A short, paved path to a small desert pond." },
+      { name: "Smith Spring Trail", level: "moderate", note: "A 2.3-mile loop to a shady spring in the desert." },
+      { name: "McKittrick Canyon", level: "moderate", note: "About 4.8 miles round trip to an old cabin, famous for red and gold leaves in late October." },
+      { name: "Guadalupe Peak", level: "hard", note: "The highest point in Texas: an 8.4-mile round trip with a steep climb." }
+    ],
+    social: [
+      { name: "El Capitan", level: "easy", why: "A giant cliff rising from the desert, seen from pullouts on Highway 62." },
+      { name: "Devil's Hall", level: "moderate", why: "A narrow canyon with a natural rock staircase." }
+    ],
+    airports: [
+      { label: "Nearest and major", code: "ELP", name: "El Paso International", drive: "about 1 hr 45 min", note: "" }
+    ],
+    driveTo: "Pine Springs Visitor Center",
+    goodToKnow: "There are no gas stations or restaurants near the park. Carlsbad Caverns is only about 45 minutes away, so many families visit both.",
+    officialUrl: "https://www.nps.gov/gumo/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "canyonlands",
+    name: "Canyonlands",
+    states: ["Utah"],
+    lat: 38.3269,
+    lng: -109.8783,
+    summary: "Huge canyons carved by the Colorado and Green Rivers, seen from mesa-top overlooks.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Canyonlands_National_Park_Vista.jpg/1280px-Canyonlands_National_Park_Vista.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Canyonlands_National_Park_Vista.jpg",
+      credit: "Julianibarra",
+      alt: "Red rock cliffs and deep canyons stretching to the horizon."
+    },
+    bestMonths: [4, 5, 9, 10],
+    weatherNote: "Summer is hot. Winter can bring snow on the mesa top.",
+    crowdNote: "Island in the Sky is the busiest area. The Needles is much quieter.",
+    mustSees: [
+      { name: "Grand View Point", level: "easy", note: "A short paved walk to one of the biggest canyon views anywhere." },
+      { name: "Green River Overlook", level: "easy", note: "A roadside view of the winding Green River far below." },
+      { name: "Island in the Sky Visitor Center", level: "easy", note: "Exhibits, junior ranger books and a canyon view out back." },
+      { name: "Upheaval Dome", level: "moderate", note: "A 1-mile round trip to a mysterious crater." },
+      { name: "Cave Spring Trail", level: "moderate", note: "In the Needles, a short loop past an old cowboy camp, with two ladders." }
+    ],
+    social: [
+      { name: "Mesa Arch at sunrise", level: "easy", why: "A short walk to an arch on the cliff edge that glows orange at sunrise." },
+      { name: "Shafer Canyon Overlook", level: "easy", why: "A dizzying dirt road zigzags down the cliffs below." }
+    ],
+    airports: [
+      { label: "Nearest", code: "CNY", name: "Canyonlands Regional, Moab", drive: "about 30 min", note: "Small airport with few flights." },
+      { label: "Major", code: "SLC", name: "Salt Lake City International", drive: "about 4 hr", note: "" }
+    ],
+    driveTo: "Island in the Sky Visitor Center",
+    goodToKnow: "The park's areas aren't connected by roads inside the park. Island in the Sky is closest to Moab and Arches. There's no food or water for sale.",
+    officialUrl: "https://www.nps.gov/cany/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "black-canyon",
+    name: "Black Canyon of the Gunnison",
+    states: ["Colorado"],
+    lat: 38.5754,
+    lng: -107.7416,
+    summary: "A narrow canyon so deep and steep that sunlight barely reaches the river.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Soft_light_on_Painted_Wall_%2812359233-510c-41e2-9b8c-4702b68c07c1%29.jpg/1280px-Soft_light_on_Painted_Wall_%2812359233-510c-41e2-9b8c-4702b68c07c1%29.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Soft_light_on_Painted_Wall_(12359233-510c-41e2-9b8c-4702b68c07c1).jpg",
+      credit: "National Park Service",
+      alt: "The striped Painted Wall cliff in soft light above a deep, dark canyon."
+    },
+    bestMonths: [5, 6, 7, 8, 9, 10],
+    weatherNote: "South Rim Road closes past the visitor center in winter. Summers are pleasant on the rim.",
+    crowdNote: "Uncrowded most of the year.",
+    mustSees: [
+      { name: "South Rim Drive overlooks", level: "easy", note: "A 7-mile road with 12 overlooks, most a short walk from parking." },
+      { name: "Painted Wall View", level: "easy", note: "See Colorado's tallest cliff, streaked with pink stripes." },
+      { name: "Gunnison Point", level: "easy", note: "A short path from the visitor center to a big canyon view." },
+      { name: "Rim Rock Nature Trail", level: "easy", note: "A 1-mile round trip along the rim with gentle ups and downs." },
+      { name: "Warner Point Trail", level: "moderate", note: "A 1.5-mile round trip at the end of the road with views in every direction." }
+    ],
+    social: [
+      { name: "Chasm View", level: "easy", why: "A sheer drop into the narrowest part of the canyon. Hold children's hands." },
+      { name: "East Portal Road", level: "easy", why: "A very steep, winding road down to the river at the canyon bottom. Closed in winter." }
+    ],
+    airports: [
+      { label: "Nearest", code: "MTJ", name: "Montrose Regional", drive: "about 30 min", note: "" },
+      { label: "Major", code: "DEN", name: "Denver International", drive: "about 5 hr 30 min", note: "" }
+    ],
+    driveTo: "South Rim Visitor Center",
+    goodToKnow: "Many overlooks have steep drop-offs with low railings or none. Keep kids close and stay on the trails.",
+    officialUrl: "https://www.nps.gov/blca/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "great-sand-dunes",
+    name: "Great Sand Dunes",
+    states: ["Colorado"],
+    lat: 37.7916,
+    lng: -105.5943,
+    summary: "The tallest sand dunes in North America, with a seasonal creek for splashing.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Climbing_a_high_dune%2C_Great_Sand_Dunes_National_Park%2C_2009.jpg/1280px-Climbing_a_high_dune%2C_Great_Sand_Dunes_National_Park%2C_2009.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Climbing_a_high_dune,_Great_Sand_Dunes_National_Park,_2009.jpg",
+      credit: "DimiTalen",
+      alt: "Hikers climbing a tall sand dune with mountains behind."
+    },
+    bestMonths: [5, 6, 9, 10],
+    weatherNote: "Sand can reach 150°F on summer afternoons, so go early or late. Medano Creek usually flows in May and June.",
+    crowdNote: "Late May and June weekends are busiest, while the creek is flowing.",
+    mustSees: [
+      { name: "Medano Creek", level: "easy", note: "A shallow creek at the foot of the dunes, perfect for splashing, usually May to June." },
+      { name: "Visitor center and dune views", level: "easy", note: "Exhibits and a short paved path with views of the dunes." },
+      { name: "Sand sledding", level: "moderate", note: "Rent special sand sleds or boards outside the park and slide down the dunes." },
+      { name: "Zapata Falls", level: "moderate", note: "Just outside the park, wade into a crack in the rock to find a hidden waterfall." },
+      { name: "High Dune", level: "hard", note: "A steep climb in soft sand to a 700-foot dune top. There's no trail." }
+    ],
+    social: [
+      { name: "Sunset on the dunes", level: "easy", why: "Long shadows ripple across the sand as the sun goes down." },
+      { name: "Milky Way over the dunes", level: "easy", why: "The park has very dark skies, with amazing stars on clear nights." }
+    ],
+    airports: [
+      { label: "Nearest", code: "ALS", name: "San Luis Valley Regional, Alamosa", drive: "about 45 min", note: "Small airport with few flights." },
+      { label: "Major", code: "DEN", name: "Denver International", drive: "about 4 hr", note: "" }
+    ],
+    driveTo: "Great Sand Dunes Visitor Center",
+    goodToKnow: "Wear closed shoes: hot sand can burn bare feet in summer. Get off the dunes when thunderstorms roll in.",
+    officialUrl: "https://www.nps.gov/grsa/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "mesa-verde",
+    name: "Mesa Verde",
+    states: ["Colorado"],
+    lat: 37.2309,
+    lng: -108.4618,
+    summary: "Cliff dwellings built by Ancestral Pueblo people more than 700 years ago.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Canyon%2C_Mesa_Verde_National_Park%2C_Mancos%2C_CO_-_28221022468.jpg/1280px-Canyon%2C_Mesa_Verde_National_Park%2C_Mancos%2C_CO_-_28221022468.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Canyon,_Mesa_Verde_National_Park,_Mancos,_CO_-_28221022468.jpg",
+      credit: "w_lemay",
+      alt: "A deep canyon with green mesa tops and stone cliffs under a blue sky."
+    },
+    bestMonths: [5, 6, 9, 10],
+    weatherNote: "Cliff dwelling tours run only from about May to October. Winter brings snow.",
+    crowdNote: "Summer tours sell out every day.",
+    mustSees: [
+      { name: "Cliff Palace Overlook", level: "easy", note: "See the largest cliff dwelling from the rim. No tour needed." },
+      { name: "Spruce Tree House Overlook", level: "easy", note: "A well-preserved cliff dwelling seen from the rim near the museum." },
+      { name: "Chapin Mesa Archeological Museum", level: "easy", note: "Models and objects telling the story of the people who lived here." },
+      { name: "Cliff Palace tour", level: "moderate", note: "A ranger-led tour with ladders and steps into the dwelling." },
+      { name: "Balcony House tour", level: "hard", note: "Climb a 32-foot ladder and crawl through a narrow tunnel. Not for anyone afraid of heights." }
+    ],
+    social: [
+      { name: "Square Tower House", level: "easy", why: "A tall stone tower tucked under a cliff, seen from the Mesa Top Loop." },
+      { name: "Sun Temple", level: "easy", why: "A mysterious D-shaped stone building on the mesa top." }
+    ],
+    airports: [
+      { label: "Nearest", code: "DRO", name: "Durango-La Plata County", drive: "about 1 hr 15 min", note: "" },
+      { label: "Major", code: "ABQ", name: "Albuquerque International Sunport", drive: "about 4 hr 30 min", note: "" }
+    ],
+    driveTo: "Mesa Verde Visitor and Research Center",
+    goodToKnow: "Tour tickets go on sale 14 days ahead on recreation.gov and sell out fast. The road to the cliff dwellings is long and winding, about 45 minutes from the entrance.",
+    officialUrl: "https://www.nps.gov/meve/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "theodore-roosevelt",
+    name: "Theodore Roosevelt",
+    states: ["North Dakota"],
+    lat: 46.979,
+    lng: -103.5387,
+    summary: "Colorful badlands where bison, wild horses and prairie dogs roam.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/View_of_Theodore_Roosevelt_National_Park.jpg/1280px-View_of_Theodore_Roosevelt_National_Park.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:View_of_Theodore_Roosevelt_National_Park.jpg",
+      credit: "Mark Hoffman, National Park Service",
+      alt: "A wide view of green and tan badlands and a river valley."
+    },
+    bestMonths: [5, 6, 7, 8, 9],
+    weatherNote: "Summers are warm with thunderstorms. Winters are bitterly cold.",
+    crowdNote: "Summer is busiest, but it rarely feels crowded.",
+    mustSees: [
+      { name: "South Unit Scenic Loop Drive", level: "easy", note: "A 36-mile loop that reopened in late 2025 after six years of repairs." },
+      { name: "Prairie dog towns", level: "easy", note: "Watch prairie dogs pop up right next to the road." },
+      { name: "Painted Canyon Overlook", level: "easy", note: "A view over colorful badlands, right off Interstate 94." },
+      { name: "Wind Canyon Trail", level: "easy", note: "A short trail to a view over a bend in the Little Missouri River." },
+      { name: "Maltese Cross Cabin", level: "easy", note: "Theodore Roosevelt's restored ranch cabin, behind the visitor center." }
+    ],
+    social: [
+      { name: "Wild horses", level: "easy", why: "Bands of wild horses roam the South Unit and are a favorite photo." },
+      { name: "River Bend Overlook", level: "easy", why: "A stone shelter perched above a sweeping bend in the river, in the North Unit." }
+    ],
+    airports: [
+      { label: "Nearest", code: "DIK", name: "Dickinson Theodore Roosevelt Regional", drive: "about 45 min", note: "Small airport with few flights." },
+      { label: "Another option", code: "BIS", name: "Bismarck Municipal", drive: "about 2 hr", note: "" }
+    ],
+    driveTo: "Medora (South Unit)",
+    goodToKnow: "The North and South Units are about an hour apart. Bison are big and fast, so stay at least 25 yards away.",
+    officialUrl: "https://www.nps.gov/thro/index.htm",
+    lastChecked: "December 2026"
   }
 ];
