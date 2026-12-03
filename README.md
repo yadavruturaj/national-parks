@@ -62,6 +62,7 @@ to choose which part stays in view.
 - Photos: public domain images from Wikimedia Commons, credited on each park page
 
 ## Version history
+- **v0.7** 10 more parks in the West and Hawaiʻi (34 in all)
 - **v0.6** 8 more parks (24 in all), map focuses on the lower 48 states with a note about Hawaiʻi
 - **v0.5** 8 more parks (16 in all), more realistic airport driving times, photo crop setting
 - **v0.4.1** Friendly map message when the page is opened straight from a folder

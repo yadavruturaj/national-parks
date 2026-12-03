@@ -857,5 +857,361 @@ const PARKS = [
     goodToKnow: "The rock crumbles easily, so stay back from edges. Never walk up to bison. The Notch Trail closed in late August 2026 for ladder repairs, so check that it has reopened.",
     officialUrl: "https://www.nps.gov/badl/index.htm",
     lastChecked: "November 2026"
+  },
+  {
+    id: "channel-islands",
+    name: "Channel Islands",
+    states: ["California"],
+    lat: 34.0069,
+    lng: -119.7785,
+    summary: "Wild islands off the California coast, reached only by boat or small plane.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Channel_Islands_National_Park_CHIS1286.jpg/1280px-Channel_Islands_National_Park_CHIS1286.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Channel_Islands_National_Park_CHIS1286.jpg",
+      credit: "National Park Service Digital Image Archives",
+      alt: "A rocky island coastline with white waves crashing below green cliffs."
+    },
+    bestMonths: [4, 5, 6, 9, 10],
+    weatherNote: "The islands are often windy and foggy. Spring brings wildflowers, and fall usually has the calmest seas.",
+    crowdNote: "Boats sell out on summer weekends, so book early.",
+    mustSees: [
+      { name: "Boat ride across the channel", level: "easy", note: "The ride from Ventura often passes dolphins, and whales in season." },
+      { name: "Scorpion Anchorage, Santa Cruz Island", level: "easy", note: "A beach landing with picnic tables, kayaking and a flat walk to an old ranch." },
+      { name: "Island foxes", level: "easy", note: "Tiny foxes found nowhere else on Earth often wander near the campgrounds." },
+      { name: "Cavern Point Loop", level: "moderate", note: "A 2-mile loop with cliff-top views. Watch for whales." },
+      { name: "Anacapa Island", level: "moderate", note: "Climb 157 stairs from the landing, then follow flat trails with huge ocean views." }
+    ],
+    social: [
+      { name: "Inspiration Point, Anacapa", level: "moderate", why: "The classic view along the island's narrow rocky spine." },
+      { name: "Sea caves by kayak", level: "hard", why: "Guided kayak trips paddle into sea caves along Santa Cruz Island." }
+    ],
+    airports: [
+      { label: "Nearest", code: "SBA", name: "Santa Barbara Municipal", drive: "about 45 min", note: "" },
+      { label: "Major", code: "LAX", name: "Los Angeles International", drive: "about 1 hr 30 min", note: "Often longer in Los Angeles traffic." }
+    ],
+    driveTo: "Ventura Harbor, where the boats leave",
+    goodToKnow: "There's no food, water or shops on the islands, so bring everything. Pack motion sickness medicine for the boat.",
+    officialUrl: "https://www.nps.gov/chis/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "kings-canyon",
+    name: "Kings Canyon",
+    states: ["California"],
+    lat: 36.8879,
+    lng: -118.5551,
+    summary: "Giant sequoias and one of the deepest canyons in North America.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Kings_Canyon_National_Park%2C_California_%2826601078473%29.jpg/1280px-Kings_Canyon_National_Park%2C_California_%2826601078473%29.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Kings_Canyon_National_Park,_California_(26601078473).jpg",
+      credit: "Blake Carroll",
+      alt: "Mist drifting over a forested canyon with steep mountain walls."
+    },
+    bestMonths: [6, 7, 8, 9],
+    weatherNote: "The road down into the canyon (Cedar Grove) is open only from about late April to mid-November.",
+    crowdNote: "Calmer than Sequoia next door. Summer weekends at Grant Grove are busiest.",
+    mustSees: [
+      { name: "General Grant Tree", level: "easy", note: "A paved loop to the second-biggest tree on Earth, called the Nation's Christmas Tree." },
+      { name: "Fallen Monarch", level: "easy", note: "A hollow fallen sequoia you can walk right through, on the General Grant loop." },
+      { name: "Panoramic Point", level: "easy", note: "A short, steep paved walk to a view over the High Sierra." },
+      { name: "Zumwalt Meadow", level: "easy", note: "A mostly flat loop in Cedar Grove with river and cliff views." },
+      { name: "Mist Falls", level: "hard", note: "An 8-mile round trip hike to a powerful waterfall." }
+    ],
+    social: [
+      { name: "Roaring River Falls", level: "easy", why: "A short paved walk to a waterfall rushing through a granite chute." },
+      { name: "Kings Canyon Scenic Byway", level: "easy", why: "A winding road that drops deep into the canyon, with pullouts all the way." }
+    ],
+    airports: [
+      { label: "Nearest", code: "FAT", name: "Fresno Yosemite International", drive: "about 1 hr 15 min", note: "" },
+      { label: "Major", code: "LAX", name: "Los Angeles International", drive: "about 4 hr", note: "Often longer in Los Angeles traffic." }
+    ],
+    driveTo: "Grant Grove",
+    goodToKnow: "The road down to Cedar Grove is closed for winter until about mid-April 2027. Grant Grove stays open all year, but tire chains may be needed.",
+    officialUrl: "https://www.nps.gov/seki/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "lassen-volcanic",
+    name: "Lassen Volcanic",
+    states: ["California"],
+    lat: 40.4977,
+    lng: -121.4207,
+    summary: "A volcano with bubbling mud pots, steaming vents and clear mountain lakes.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Lassen_Peak_and_Lake_Helen.jpg/1280px-Lassen_Peak_and_Lake_Helen.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Lassen_Peak_and_Lake_Helen.jpg",
+      credit: "National Park Service",
+      alt: "Rocky Lassen Peak rising above the deep blue water of Lake Helen."
+    },
+    bestMonths: [7, 8, 9],
+    weatherNote: "Heavy snow keeps the main park road closed for much of the year. It usually opens all the way by early July.",
+    crowdNote: "One of the quieter parks. August weekends are busiest.",
+    mustSees: [
+      { name: "Sulphur Works", level: "easy", note: "Bubbling mud pots and steam right next to the road. They smell like rotten eggs!" },
+      { name: "Manzanita Lake", level: "easy", note: "A flat 1.8-mile loop around a lake with views of Lassen Peak." },
+      { name: "Lake Helen", level: "easy", note: "A blue lake right beside the road at the foot of Lassen Peak." },
+      { name: "Bumpass Hell", level: "moderate", note: "A 3-mile round trip to the park's biggest area of boiling pools, seen from boardwalks." },
+      { name: "Lassen Peak Trail", level: "hard", note: "A steep 5-mile round trip to the top of the volcano." }
+    ],
+    social: [
+      { name: "Lassen Peak reflected in Manzanita Lake", level: "easy", why: "The mountain mirrored in still water, best at sunrise." },
+      { name: "Kings Creek Falls", level: "moderate", why: "A forest hike to a waterfall tumbling down a rocky staircase." }
+    ],
+    airports: [
+      { label: "Nearest", code: "RDD", name: "Redding Regional", drive: "about 1 hr", note: "Small airport with few flights." },
+      { label: "Major", code: "SMF", name: "Sacramento International", drive: "about 3 hr", note: "" }
+    ],
+    driveTo: "Kohm Yah-mah-nee Visitor Center",
+    goodToKnow: "Stay on boardwalks in the steaming areas. The ground can be thin, and the water is boiling hot.",
+    officialUrl: "https://www.nps.gov/lavo/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "pinnacles",
+    name: "Pinnacles",
+    states: ["California"],
+    lat: 36.4906,
+    lng: -121.1825,
+    summary: "Rocky spires, cool talus caves and California condors soaring overhead.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pinnacles_National_Park_PINN3708.jpg/1280px-Pinnacles_National_Park_PINN3708.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Pinnacles_National_Park_PINN3708.jpg",
+      credit: "National Park Service Digital Image Archives",
+      alt: "Jagged reddish rock spires rising above green, brush-covered hills."
+    },
+    bestMonths: [2, 3, 4, 5, 10, 11],
+    weatherNote: "Summer is very hot, often over 100°F. Spring has wildflowers.",
+    crowdNote: "Spring weekends are busiest, and parking lots fill early.",
+    mustSees: [
+      { name: "Pinnacles Visitor Center", level: "easy", note: "Exhibits about condors and the park's rocks, at the east entrance." },
+      { name: "Bear Gulch Cave", level: "moderate", note: "A short trail through a dark cave made of fallen boulders. Bring a flashlight. Parts close for bats." },
+      { name: "Bear Gulch Reservoir", level: "moderate", note: "A small lake above the cave, a good place to turn around." },
+      { name: "Balconies Cave", level: "moderate", note: "From the west side, a mostly flat trail to a cave you scramble through with a flashlight." },
+      { name: "Condor Gulch Trail", level: "moderate", note: "A climb to an overlook where condors are often seen." }
+    ],
+    social: [
+      { name: "High Peaks Trail", level: "hard", why: "Steep steps carved into the rock, with condors gliding close by." }
+    ],
+    airports: [
+      { label: "Nearest", code: "SJC", name: "San José Mineta International", drive: "about 1 hr 30 min", note: "" },
+      { label: "Major", code: "SFO", name: "San Francisco International", drive: "about 2 hr", note: "Often longer in Bay Area traffic." }
+    ],
+    driveTo: "the east entrance",
+    goodToKnow: "No road crosses the park. The east and west entrances aren't connected by car, so pick one before you go.",
+    officialUrl: "https://www.nps.gov/pinn/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "redwood",
+    name: "Redwood",
+    states: ["California"],
+    lat: 41.2132,
+    lng: -124.0046,
+    summary: "The tallest trees on Earth, plus wild beaches and herds of elk.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Redwood_National_Park_REDW9342.jpg/1280px-Redwood_National_Park_REDW9342.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Redwood_National_Park_REDW9342.jpg",
+      credit: "National Park Service Digital Image Archives",
+      alt: "Tall redwood trunks rising through a shady green forest."
+    },
+    bestMonths: [5, 6, 7, 8, 9, 10],
+    weatherNote: "It's cool and often foggy, even in summer. Winters are rainy.",
+    crowdNote: "Summer is busiest, but trails rarely feel crowded.",
+    mustSees: [
+      { name: "Lady Bird Johnson Grove", level: "easy", note: "A gentle 1.5-mile loop through a quiet redwood grove." },
+      { name: "Big Tree Wayside", level: "easy", note: "A short, flat walk to a giant redwood right by the parking lot." },
+      { name: "Elk Prairie", level: "easy", note: "Roosevelt elk often graze in the open meadow near the visitor center." },
+      { name: "Klamath River Overlook", level: "easy", note: "A high viewpoint where you may spot whales offshore." },
+      { name: "Fern Canyon", level: "moderate", note: "Walk between 50-foot walls covered in ferns. Expect wet feet and creek crossings." }
+    ],
+    social: [
+      { name: "Stout Grove", level: "easy", why: "A flat loop among huge redwoods that often glow in morning light." },
+      { name: "Newton B. Drury Scenic Parkway", level: "easy", why: "A winding road through towering old-growth redwoods." }
+    ],
+    airports: [
+      { label: "Nearest", code: "ACV", name: "California Redwood Coast-Humboldt County", drive: "about 45 min", note: "Small airport with few flights." },
+      { label: "Major", code: "SFO", name: "San Francisco International", drive: "about 5 hr 30 min", note: "" }
+    ],
+    driveTo: "Prairie Creek Visitor Center",
+    goodToKnow: "The park is run together with three California state parks. Parking for Fern Canyon needs a permit from about mid-May to mid-September.",
+    officialUrl: "https://www.nps.gov/redw/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "crater-lake",
+    name: "Crater Lake",
+    states: ["Oregon"],
+    lat: 42.8684,
+    lng: -122.1685,
+    summary: "The deepest lake in the US, bright blue and ringed by cliffs.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Crater_Lake_National_Park_-_HCP_-_October_13%2C_2022_-_015.jpg/1280px-Crater_Lake_National_Park_-_HCP_-_October_13%2C_2022_-_015.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Crater_Lake_National_Park_-_HCP_-_October_13,_2022_-_015.jpg",
+      credit: "Vulturesong",
+      alt: "Deep blue Crater Lake with Wizard Island, framed by pine trees."
+    },
+    bestMonths: [7, 8, 9],
+    weatherNote: "Snow often stays into July. Rim Drive is usually open only from about July to October.",
+    crowdNote: "July and August are busiest.",
+    mustSees: [
+      { name: "Rim Village and Sinnott Overlook", level: "easy", note: "The main viewpoint over the lake, steps from parking." },
+      { name: "Rim Drive viewpoints", level: "easy", note: "Stop at overlooks around the rim. Part of East Rim Drive was closed for construction in 2026." },
+      { name: "Plaikni Falls", level: "easy", note: "A gentle 2-mile round trip through forest to a waterfall." },
+      { name: "Watchman Peak", level: "moderate", note: "A 1.6-mile round trip to a fire lookout above Wizard Island." },
+      { name: "Garfield Peak", level: "hard", note: "A steep 3.4-mile round trip from Rim Village." }
+    ],
+    social: [
+      { name: "Wizard Island from Watchman Overlook", level: "easy", why: "The famous island-in-a-lake view, from a roadside pullout." },
+      { name: "Phantom Ship Overlook", level: "easy", why: "A small rocky island that looks like a ghostly ship." }
+    ],
+    airports: [
+      { label: "Nearest", code: "MFR", name: "Rogue Valley International-Medford", drive: "about 1 hr 30 min", note: "" },
+      { label: "Major", code: "PDX", name: "Portland International", drive: "about 4 hr 30 min", note: "" }
+    ],
+    driveTo: "Rim Village",
+    goodToKnow: "The trail down to the lake (Cleetwood Cove) is closed for rebuilding through 2028, so there are no boat tours or swimming. Snow closes most roads from about November to June.",
+    officialUrl: "https://www.nps.gov/crla/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "north-cascades",
+    name: "North Cascades",
+    states: ["Washington"],
+    lat: 48.7718,
+    lng: -121.2985,
+    summary: "Jagged peaks, glaciers and bright turquoise lakes along a scenic highway.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/North_Cascades_National_Park_-_HCP_-_October_20%2C_2022_-_040.jpg/1280px-North_Cascades_National_Park_-_HCP_-_October_20%2C_2022_-_040.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:North_Cascades_National_Park_-_HCP_-_October_20,_2022_-_040.jpg",
+      credit: "Vulturesong",
+      alt: "Forested slopes and rugged mountains under a blue sky with clouds."
+    },
+    bestMonths: [7, 8, 9],
+    weatherNote: "Highway 20 closes every winter, usually from about November to April.",
+    crowdNote: "One of the least visited parks. Summer weekends bring more people to Diablo Lake.",
+    mustSees: [
+      { name: "Diablo Lake Overlook", level: "easy", note: "A roadside view of a glowing turquoise lake." },
+      { name: "Trail of the Cedars, Newhalem", level: "easy", note: "A flat loop that starts across a suspension bridge over the river." },
+      { name: "Ladder Creek Falls", level: "easy", note: "A short garden path to a waterfall lit with colored lights at night." },
+      { name: "Washington Pass Overlook", level: "easy", note: "A short paved walk to views of the towering Liberty Bell spires, on Highway 20." },
+      { name: "Maple Pass Loop", level: "hard", note: "A 7-mile loop past alpine lakes, with larches that turn gold in fall." }
+    ],
+    social: [
+      { name: "Blue Lake", level: "moderate", why: "A 4.4-mile round trip to a jewel-colored lake below rocky peaks." },
+      { name: "Diablo Lake from a kayak", level: "moderate", why: "Paddling the bright green-blue water is a favorite summer photo." }
+    ],
+    airports: [
+      { label: "Nearest and major", code: "SEA", name: "Seattle-Tacoma International", drive: "about 2 hr 15 min", note: "" }
+    ],
+    driveTo: "Newhalem",
+    goodToKnow: "A rockslide kept Highway 20 closed until mid-June in 2026, so check the opening date for a spring trip. Some favorite stops are in the national forest next to the park.",
+    officialUrl: "https://www.nps.gov/noca/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "great-basin",
+    name: "Great Basin",
+    states: ["Nevada"],
+    lat: 38.9833,
+    lng: -114.3,
+    summary: "Ancient bristlecone pines, a marble cave and some of the darkest night skies in the country.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Great_Basin_National_Park_by_night.jpg/1280px-Great_Basin_National_Park_by_night.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Great_Basin_National_Park_by_night.jpg",
+      credit: "National Park Service",
+      alt: "A twisted bristlecone pine tree under a starry night sky."
+    },
+    bestMonths: [6, 7, 8, 9],
+    weatherNote: "The high scenic drive usually opens all the way only from about June to October. Nights are cold even in summer.",
+    crowdNote: "One of the least crowded parks, but cave tours can sell out in summer.",
+    mustSees: [
+      { name: "Wheeler Peak Scenic Drive", level: "easy", note: "A 12-mile road climbing to 10,000 feet with big views." },
+      { name: "Night sky programs", level: "easy", note: "Rangers lead stargazing with telescopes in summer." },
+      { name: "Lehman Caves tour", level: "moderate", note: "A ranger-led tour through a marble cave full of formations. Book ahead." },
+      { name: "Alpine Lakes Loop", level: "moderate", note: "A 2.7-mile loop past two mountain lakes below Wheeler Peak." },
+      { name: "Bristlecone Pine Trail", level: "moderate", note: "About 3 miles round trip to trees that are thousands of years old." }
+    ],
+    social: [
+      { name: "Bristlecones under the Milky Way", level: "moderate", why: "Ancient twisted trees against a sky packed with stars." },
+      { name: "Wheeler Peak from Stella Lake", level: "moderate", why: "A snowy peak reflected in a quiet mountain lake." }
+    ],
+    airports: [
+      { label: "Nearest", code: "SLC", name: "Salt Lake City International", drive: "about 3 hr 45 min", note: "" },
+      { label: "Another option", code: "LAS", name: "Las Vegas Harry Reid International", drive: "about 4 hr 30 min", note: "" }
+    ],
+    driveTo: "Lehman Caves Visitor Center",
+    goodToKnow: "Towns are small and far apart. Fill up on gas and food in Baker or Ely before you arrive.",
+    officialUrl: "https://www.nps.gov/grba/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "haleakala",
+    name: "Haleakalā",
+    states: ["Hawaii"],
+    lat: 20.7204,
+    lng: -156.1552,
+    summary: "A huge volcanic crater above the clouds, plus waterfalls and pools on Maui's coast.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Haleakala_National_Park_HALE1827.jpg/1280px-Haleakala_National_Park_HALE1827.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Haleakala_National_Park_HALE1827.jpg",
+      credit: "National Park Service Digital Image Archives",
+      alt: "Reddish volcanic crater landscape with a wooden Haleakalā Crater sign."
+    },
+    bestMonths: [4, 5, 6, 9, 10],
+    weatherNote: "The summit is 10,000 feet high and can be near freezing at sunrise. Bring warm layers.",
+    crowdNote: "Sunrise is very popular and needs a reservation.",
+    mustSees: [
+      { name: "Puʻu ʻUlaʻula summit", level: "easy", note: "A short walk to the highest viewpoint on Maui." },
+      { name: "Leleiwi Overlook", level: "easy", note: "A short walk to a crater view, often above a sea of clouds." },
+      { name: "Pools of ʻOheʻo", level: "easy", note: "In the Kīpahulu area, a short loop to pools and waterfalls by the ocean. Swimming may be closed." },
+      { name: "Sliding Sands Trail", level: "moderate", note: "Walk a little way down into the crater. The climb back up is slow at this height." },
+      { name: "Pīpīwai Trail", level: "moderate", note: "A 4-mile round trip past a giant banyan tree and a bamboo forest to a 400-foot waterfall." }
+    ],
+    social: [
+      { name: "Sunrise above the clouds", level: "easy", why: "One of the most famous sunrises in the world. A reservation is required." },
+      { name: "Silversword plants", level: "easy", why: "Rare silvery plants that grow only here, near the summit." }
+    ],
+    airports: [
+      { label: "Nearest and major", code: "OGG", name: "Kahului Airport", drive: "about 1 hr 30 min", note: "" }
+    ],
+    driveTo: "the summit",
+    goodToKnow: "A sunrise reservation is needed to drive to the summit between 3 and 7 a.m. The summit and the Kīpahulu coast are far apart, so plan them as separate days.",
+    officialUrl: "https://www.nps.gov/hale/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "saguaro",
+    name: "Saguaro",
+    states: ["Arizona"],
+    lat: 32.2967,
+    lng: -111.1666,
+    summary: "Forests of giant saguaro cacti on both sides of Tucson.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Saguaro_cactus_forest.jpg/1280px-Saguaro_cactus_forest.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Saguaro_cactus_forest.jpg",
+      credit: "Todd M. Edgar, National Park Service",
+      alt: "A hillside covered with tall saguaro cacti under a blue sky."
+    },
+    bestMonths: [1, 2, 3, 4, 10, 11, 12],
+    weatherNote: "Summer is very hot. Saguaro flowers bloom in May and June.",
+    crowdNote: "Winter and spring are busiest, but it rarely feels crowded.",
+    mustSees: [
+      { name: "Cactus Forest Loop Drive", level: "easy", note: "An 8-mile paved loop through thick saguaro forest in the east district." },
+      { name: "Desert Discovery Trail", level: "easy", note: "A flat, paved half-mile path with signs about desert life, in the west district." },
+      { name: "Signal Hill petroglyphs", level: "easy", note: "A short climb to rocks carved by the Hohokam people long ago." },
+      { name: "Bajada Loop Drive", level: "easy", note: "A gravel drive through dense cactus in the west district." },
+      { name: "Valley View Overlook Trail", level: "easy", note: "A short trail to a wide view over a saguaro-filled valley." }
+    ],
+    social: [
+      { name: "Saguaros at sunset", level: "easy", why: "Cactus silhouettes against a glowing sky, especially in the west district." }
+    ],
+    airports: [
+      { label: "Nearest", code: "TUS", name: "Tucson International", drive: "about 30 min", note: "" },
+      { label: "Major", code: "PHX", name: "Phoenix Sky Harbor", drive: "about 2 hr", note: "" }
+    ],
+    driveTo: "Red Hills Visitor Center (west district)",
+    goodToKnow: "The park has two districts on opposite sides of Tucson, about an hour apart. Keep kids away from cholla cactus: its spines grab onto clothes and skin.",
+    officialUrl: "https://www.nps.gov/sagu/index.htm",
+    lastChecked: "December 2026"
   }
 ];
