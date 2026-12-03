@@ -10,10 +10,12 @@ A phone-first website that helps families plan trips to US national parks.
 - A page for each park: must sees with kid ratings, popular photo spots,
   best months, airports with driving times, and the official park link
 
-It has 24 of the 63 parks so far: Yellowstone, Grand Canyon, Yosemite, Great Smoky Mountains,
-Zion, Acadia, Rocky Mountain, Everglades, Grand Teton, Joshua Tree, Olympic, Glacier,
-Bryce Canyon, Arches, Mount Rainier, Cuyahoga Valley, Indiana Dunes, Hot Springs, Shenandoah,
-Hawaiʻi Volcanoes, Death Valley, Sequoia, Capitol Reef and Badlands.
+It has 53 of the 63 parks: every park in the lower 48 states plus the two in Hawaiʻi.
+
+**Coming later** (listed in a note under the park cards): Alaska's 8 parks (Denali, Gates of the Arctic,
+Glacier Bay, Katmai, Kenai Fjords, Kobuk Valley, Lake Clark, Wrangell–St. Elias),
+National Park of American Samoa and Virgin Islands National Park.
+Many are reached only by small plane or boat, so they need a different kind of guide.
 
 The map focuses on the lower 48 states. Zoom out, or pick Hawaii in the state filter, to see Hawaiʻi.
 
@@ -44,12 +46,15 @@ to choose which part stays in view.
 - **Good for little kids:** at least 3 must sees are rated Easy.
 - **Nearest airport:** the closest one with regular airline flights.
 
-## About the information (November 2026)
+## About the information (November–December 2026)
 - **Checked by web search:** several closures and reservation rules
   (Yellowstone, Grand Canyon North Rim, Yosemite, Laurel Falls, Acadia, Rocky Mountain,
   Arches, Glacier, Mount Rainier, Grand Teton construction, Joshua Tree, Cuyahoga Valley,
   Indiana Dunes, Shenandoah, Hawaiʻi Volcanoes, Death Valley, Sequoia, Capitol Reef, Badlands,
-  Hot Springs).
+  Hot Springs, Kings Canyon road closure, Crater Lake trail closure, North Cascades highway,
+  Haleakalā sunrise reservations, Carlsbad Caverns timed entry, Big Bend Chisos Basin,
+  Mesa Verde tour tickets, Theodore Roosevelt Scenic Loop, Wind Cave elevators,
+  Gateway Arch tram, Mammoth Cave tours, Dry Tortugas ferry).
 - **Driving times:** typical times without traffic, rounded. The OSRM route service was tried first,
   but it overestimated by about a third (for example, Las Vegas to Zion as 3 hr 47 min instead of
   about 2 hr 45 min), so its numbers are not used.
@@ -62,6 +67,7 @@ to choose which part stays in view.
 - Photos: public domain images from Wikimedia Commons, credited on each park page
 
 ## Version history
+- **v0.9** Last 9 easy-to-reach parks in the Midwest and East (53 in all), plus a "Coming later" note for the 10 remote parks
 - **v0.8** 10 more parks in the Southwest and the Plains (44 in all)
 - **v0.7** 10 more parks in the West and Hawaiʻi (34 in all)
 - **v0.6** 8 more parks (24 in all), map focuses on the lower 48 states with a note about Hawaiʻi

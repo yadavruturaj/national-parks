@@ -228,3 +228,9 @@ footer a { color: #fff; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* Footnote under the park cards: parks not in the guide yet */
+.coming-later { margin-top: 32px; padding: 20px 22px; border: 1.5px dashed var(--line); border-radius: var(--radius); background: var(--paper); }
+.coming-later h3 { margin: 0 0 8px; font-size: 1.1rem; }
+.coming-later p { margin: 0 0 8px; line-height: 1.55; }
+.coming-later p:last-child { margin-bottom: 0; }

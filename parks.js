@@ -1570,5 +1570,322 @@ const PARKS = [
     goodToKnow: "The North and South Units are about an hour apart. Bison are big and fast, so stay at least 25 yards away.",
     officialUrl: "https://www.nps.gov/thro/index.htm",
     lastChecked: "December 2026"
+  },
+  {
+    id: "wind-cave",
+    name: "Wind Cave",
+    states: ["South Dakota"],
+    lat: 43.5724,
+    lng: -103.4839,
+    summary: "One of the world's longest caves, under a prairie full of bison.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Bison_in_yellow_sweetclover%2C_Wind_Cave_National_Park%2C_2009.jpg/1280px-Bison_in_yellow_sweetclover%2C_Wind_Cave_National_Park%2C_2009.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Bison_in_yellow_sweetclover,_Wind_Cave_National_Park,_2009.jpg",
+      credit: "DimiTalen",
+      alt: "Bison grazing in a field of yellow wildflowers."
+    },
+    bestMonths: [5, 6, 7, 8, 9],
+    weatherNote: "The cave stays about 54°F all year. Summer days on the prairie are warm with storms.",
+    crowdNote: "Summer cave tours fill up, especially near the Mount Rushmore crowds.",
+    mustSees: [
+      { name: "Garden of Eden cave tour", level: "easy", note: "The shortest and easiest tour, about 1 hour with about 150 stairs." },
+      { name: "Wildlife drive", level: "easy", note: "Drive Highway 87 through the park to see bison, pronghorn and prairie dogs." },
+      { name: "Visitor center", level: "easy", note: "Exhibits about the cave and the prairie above it." },
+      { name: "Natural Entrance cave tour", level: "moderate", note: "See the small hole where the cave 'breathes', then about 300 stairs, mostly down." },
+      { name: "Rankin Ridge Trail", level: "moderate", note: "A 1-mile loop to the highest point in the park and a fire tower." }
+    ],
+    social: [
+      { name: "Boxwork", level: "easy", why: "Thin crisscrossing rock fins on the cave ceiling, rarely found anywhere else." },
+      { name: "Bison on the prairie", level: "easy", why: "Herds often graze right beside the road." }
+    ],
+    airports: [
+      { label: "Nearest and major", code: "RAP", name: "Rapid City Regional", drive: "about 1 hr", note: "" }
+    ],
+    driveTo: "Wind Cave Visitor Center",
+    goodToKnow: "Cave tours depend on the elevators, which have broken down in the past, so check tour status before you go. Mount Rushmore is about 45 minutes away.",
+    officialUrl: "https://www.nps.gov/wica/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "gateway-arch",
+    name: "Gateway Arch",
+    states: ["Missouri"],
+    lat: 38.6247,
+    lng: -90.1848,
+    summary: "A 630-foot steel arch in downtown St. Louis, with a tiny tram to the top.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/St._Louis_Skyline_Gateway_Arch_The_Thunderbirds_June_12%2C_2017.jpg/1280px-St._Louis_Skyline_Gateway_Arch_The_Thunderbirds_June_12%2C_2017.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:St._Louis_Skyline_Gateway_Arch_The_Thunderbirds_June_12,_2017.jpg",
+      credit: "Tech. Sgt. Christopher Boitz, U.S. Air Force",
+      alt: "The Gateway Arch and the St. Louis skyline beside the Mississippi River."
+    },
+    bestMonths: [4, 5, 6, 9, 10],
+    weatherNote: "Summers are hot and humid. Everything important is indoors, so it works year round.",
+    crowdNote: "Summer weekends and holidays are busiest. Tram tickets often sell out.",
+    mustSees: [
+      { name: "Museum at the Gateway Arch", level: "easy", note: "Free exhibits under the arch about westward expansion." },
+      { name: "Arch grounds", level: "easy", note: "Walk paved paths around the base and the park along the river." },
+      { name: "Documentary film", level: "easy", note: "A short film about how the arch was built." },
+      { name: "Riverboat cruise", level: "easy", note: "A one-hour cruise on the Mississippi River." },
+      { name: "Tram to the top", level: "moderate", note: "A 4-minute ride in a small pod to windows 630 feet up. Tight for anyone afraid of small spaces." }
+    ],
+    social: [
+      { name: "Looking straight up", level: "easy", why: "Stand at one leg of the arch and look up the shiny steel." },
+      { name: "View from across the river", level: "easy", why: "Malcolm W. Martin Park in Illinois frames the whole arch and skyline." }
+    ],
+    airports: [
+      { label: "Nearest and major", code: "STL", name: "St. Louis Lambert International", drive: "about 20 min", note: "" }
+    ],
+    driveTo: "Gateway Arch",
+    goodToKnow: "The grounds and museum are free. Buy tram tickets online ahead of time. Everyone goes through a security check to enter.",
+    officialUrl: "https://www.nps.gov/jeff/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "isle-royale",
+    name: "Isle Royale",
+    states: ["Michigan"],
+    lat: 48.0,
+    lng: -88.9,
+    summary: "A wild island in Lake Superior with moose, wolves and no cars.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Isle_Royale_National_Park_ISRO2826.jpg/1280px-Isle_Royale_National_Park_ISRO2826.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Isle_Royale_National_Park_ISRO2826.jpg",
+      credit: "National Park Service Digital Image Archives",
+      alt: "A rocky, forested shoreline on Lake Superior."
+    },
+    bestMonths: [6, 7, 8, 9],
+    weatherNote: "Cool even in summer, with fog and wind on the lake. Bring layers and rain gear.",
+    crowdNote: "One of the least visited parks. Ferry seats and the lodge book up early.",
+    mustSees: [
+      { name: "Ferry ride", level: "easy", note: "A 3 to 6 hour boat ride from Michigan or Minnesota, depending on the port." },
+      { name: "Rock Harbor", level: "easy", note: "The main village, with a lodge, store and boat tours." },
+      { name: "Rock Harbor Lighthouse", level: "easy", note: "Reached on a boat tour, with a small museum inside." },
+      { name: "Moose watching", level: "easy", note: "Moose often feed in marshes and shallow bays." },
+      { name: "Scoville Point Trail", level: "moderate", note: "A 4.2-mile loop along rocky shoreline from Rock Harbor." }
+    ],
+    social: [
+      { name: "Northern lights", level: "easy", why: "Dark skies over the lake are good for seeing the aurora." },
+      { name: "Ojibway Tower", level: "hard", why: "A fire tower with views across the island and the lake." }
+    ],
+    airports: [
+      { label: "Nearest", code: "CMX", name: "Houghton County Memorial", drive: "about 10 min to the Houghton ferry", note: "Small airport with few flights." },
+      { label: "Major", code: "MSP", name: "Minneapolis–Saint Paul International", drive: "about 5 hr to the Grand Portage ferry", note: "" }
+    ],
+    driveTo: "Houghton ferry dock",
+    goodToKnow: "You can only get there by ferry or seaplane, and the park is closed from November 1 to April 15. Book ferries and the Rock Harbor Lodge months ahead.",
+    officialUrl: "https://www.nps.gov/isro/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "voyageurs",
+    name: "Voyageurs",
+    states: ["Minnesota"],
+    lat: 48.4841,
+    lng: -92.8271,
+    summary: "A water park in the north woods, explored by boat and canoe.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Voyageurs_National_Park_VOYA9501.jpg/1280px-Voyageurs_National_Park_VOYA9501.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Voyageurs_National_Park_VOYA9501.jpg",
+      credit: "National Park Service Digital Image Archives",
+      alt: "Calm lake water with rocky, pine-covered islands."
+    },
+    bestMonths: [6, 7, 8, 9],
+    weatherNote: "Summers are mild. Winters are very cold, and the lakes freeze.",
+    crowdNote: "Rarely crowded.",
+    mustSees: [
+      { name: "Rainy Lake Visitor Center", level: "easy", note: "Exhibits, junior ranger books and boat tour departures." },
+      { name: "Kettle Falls boat tour", level: "easy", note: "A ranger-led tour to a historic hotel only reachable by water." },
+      { name: "Oberholtzer Trail", level: "easy", note: "A short trail through the forest near the visitor center." },
+      { name: "Ellsworth Rock Gardens", level: "easy", note: "Terraced gardens with rock sculptures, reached by boat." },
+      { name: "Canoeing and kayaking", level: "moderate", note: "Paddle calm bays. Rent boats or join a ranger canoe trip." }
+    ],
+    social: [
+      { name: "Northern lights", level: "easy", why: "Very dark skies make the aurora a common sight in fall and winter." },
+      { name: "Loons on the lake", level: "easy", why: "Listen for their haunting calls at dawn and dusk." }
+    ],
+    airports: [
+      { label: "Nearest", code: "INL", name: "Falls International, International Falls", drive: "about 20 min", note: "Small airport with few flights." },
+      { label: "Major", code: "MSP", name: "Minneapolis–Saint Paul International", drive: "about 5 hr", note: "" }
+    ],
+    driveTo: "Rainy Lake Visitor Center",
+    goodToKnow: "Most of the park is water, so plan at least one boat tour. Bring bug spray in early summer.",
+    officialUrl: "https://www.nps.gov/voya/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "mammoth-cave",
+    name: "Mammoth Cave",
+    states: ["Kentucky"],
+    lat: 37.1862,
+    lng: -86.1,
+    summary: "The world's longest known cave system, with ranger tours for every age.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Mammoth_Cave_Nat_Park_banner.jpg/1280px-Mammoth_Cave_Nat_Park_banner.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Mammoth_Cave_Nat_Park_banner.jpg",
+      credit: "National Park Service",
+      alt: "Lit stone formations inside Mammoth Cave."
+    },
+    bestMonths: [4, 5, 6, 9, 10],
+    weatherNote: "The cave stays about 54°F all year, so bring a jacket even in summer.",
+    crowdNote: "Summer and holiday weekends are busiest, and popular tours sell out.",
+    mustSees: [
+      { name: "Frozen Niagara tour", level: "easy", note: "A short tour to a giant 'waterfall' of stone. Good for young kids." },
+      { name: "Green River Ferry", level: "easy", note: "A tiny car ferry across the river." },
+      { name: "Heritage Trail", level: "easy", note: "An accessible boardwalk near the visitor center." },
+      { name: "Historic tour", level: "moderate", note: "About 2 hours through huge passages with lots of stairs." },
+      { name: "Domes and Dripstones tour", level: "moderate", note: "Hundreds of stairs into tall domes and decorated rooms." }
+    ],
+    social: [
+      { name: "Historic Entrance", level: "easy", why: "Cool air pours out of the big cave mouth, a short walk from the visitor center." }
+    ],
+    airports: [
+      { label: "Nearest", code: "BNA", name: "Nashville International", drive: "about 1 hr 30 min", note: "" },
+      { label: "Another option", code: "SDF", name: "Louisville Muhammad Ali International", drive: "about 1 hr 30 min", note: "" }
+    ],
+    driveTo: "Mammoth Cave Visitor Center",
+    goodToKnow: "You can only enter the cave on a ranger tour. Book on recreation.gov ahead of time, because tours change with the season and sell out.",
+    officialUrl: "https://www.nps.gov/maca/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "new-river-gorge",
+    name: "New River Gorge",
+    states: ["West Virginia"],
+    lat: 38.07,
+    lng: -81.08,
+    summary: "A deep, forested gorge with a famous bridge, whitewater and old mining towns.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/New_River_Gorge_and_Bridge.jpg/1280px-New_River_Gorge_and_Bridge.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:New_River_Gorge_and_Bridge.jpg",
+      credit: "Ken Thomas",
+      alt: "A steel arch bridge high above a river in a wooded gorge."
+    },
+    bestMonths: [5, 6, 9, 10],
+    weatherNote: "Summers are warm and humid. Fall colors peak in mid-October.",
+    crowdNote: "Busy on summer and fall weekends, very busy on Bridge Day in October.",
+    mustSees: [
+      { name: "Canyon Rim Visitor Center", level: "easy", note: "Exhibits and a boardwalk to a classic view of the bridge." },
+      { name: "Fayette Station Road", level: "easy", note: "A narrow, twisting road down to the river and under the bridge." },
+      { name: "Grandview", level: "easy", note: "A big overlook above a bend in the river." },
+      { name: "Thurmond", level: "easy", note: "A tiny historic railroad town." },
+      { name: "Long Point Trail", level: "moderate", note: "A 3.2-mile round trip to a rock point facing the bridge." }
+    ],
+    social: [
+      { name: "Bridge Walk", level: "hard", why: "A guided walk on a catwalk under the bridge, 851 feet above the river. Ages 10 and up." },
+      { name: "Sandstone Falls", level: "easy", why: "A wide waterfall with a boardwalk across little islands." }
+    ],
+    airports: [
+      { label: "Nearest", code: "CRW", name: "West Virginia International Yeager, Charleston", drive: "about 1 hr", note: "" }
+    ],
+    driveTo: "Canyon Rim Visitor Center",
+    goodToKnow: "Whitewater rafting companies have age limits for the big rapids, but gentler trips work for kids. On Bridge Day (the third Saturday of October) the bridge closes to cars.",
+    officialUrl: "https://www.nps.gov/neri/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "congaree",
+    name: "Congaree",
+    states: ["South Carolina"],
+    lat: 33.7948,
+    lng: -80.7821,
+    summary: "A boardwalk through a giant old-growth forest in a river floodplain.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Congaree_National_Park_is_located_in_South_Carolina_and_was_added_to_the_Network_in_2020._During_the_Civil_War%2C_the_floodplain_%286697d8d3-80a5-4c87-8624-697c3c21ce72%29.jpg/1280px-thumbnail.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Congaree_National_Park_is_located_in_South_Carolina_and_was_added_to_the_Network_in_2020._During_the_Civil_War,_the_floodplain_(6697d8d3-80a5-4c87-8624-697c3c21ce72).jpg",
+      credit: "National Park Service",
+      alt: "A wooden boardwalk through a green swamp forest."
+    },
+    bestMonths: [3, 4, 5, 10, 11],
+    weatherNote: "Summers are hot, humid and buggy. Spring and fall are pleasant.",
+    crowdNote: "Quiet most of the year, except during the firefly event in May.",
+    mustSees: [
+      { name: "Boardwalk Loop", level: "easy", note: "A 2.6-mile boardwalk through towering trees. Stroller friendly." },
+      { name: "Harry Hampton Visitor Center", level: "easy", note: "Exhibits, junior ranger books and maps." },
+      { name: "Weston Lake Loop", level: "moderate", note: "A 4.4-mile loop past a quiet lake, often muddy." },
+      { name: "Cedar Creek canoe trail", level: "moderate", note: "Paddle a calm creek under big trees. Join a ranger trip or rent a canoe outside the park." }
+    ],
+    social: [
+      { name: "Synchronous fireflies", level: "easy", why: "In mid-May, fireflies blink together. Entry is by lottery." },
+      { name: "Cypress knees", level: "easy", why: "Knobby wooden 'knees' poke up from the swamp around the trees." }
+    ],
+    airports: [
+      { label: "Nearest", code: "CAE", name: "Columbia Metropolitan", drive: "about 30 min", note: "" },
+      { label: "Major", code: "CLT", name: "Charlotte Douglas International", drive: "about 1 hr 45 min", note: "" }
+    ],
+    driveTo: "Harry Hampton Visitor Center",
+    goodToKnow: "Parts of the boardwalk and trails close when the river floods. Bring bug spray, especially from spring to fall.",
+    officialUrl: "https://www.nps.gov/cong/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "biscayne",
+    name: "Biscayne",
+    states: ["Florida"],
+    lat: 25.4824,
+    lng: -80.2083,
+    summary: "Turquoise bay, coral reefs and little islands near Miami.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Biscayne_National_Park_H-adams_key_sunset.jpg/1280px-Biscayne_National_Park_H-adams_key_sunset.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Biscayne_National_Park_H-adams_key_sunset.jpg",
+      credit: "National Park Service Digital Image Archives",
+      alt: "Sunset over calm water and palm trees on a small key."
+    },
+    bestMonths: [12, 1, 2, 3, 4],
+    weatherNote: "Winter is dry and pleasant. Summer is hot with daily storms, and hurricane season runs June to November.",
+    crowdNote: "Rarely crowded on land. Weekends bring lots of private boats.",
+    mustSees: [
+      { name: "Dante Fascell Visitor Center", level: "easy", note: "Exhibits, a waterfront walk and the starting point for boat tours." },
+      { name: "Boca Chita Key", level: "easy", note: "A tiny island with a lighthouse, reached on a boat tour." },
+      { name: "Paddling the mangroves", level: "moderate", note: "Rent a kayak or canoe and paddle along the shore." },
+      { name: "Snorkel tour", level: "moderate", note: "See coral and colorful fish on a guided boat trip. Strong swimmers only." },
+      { name: "Maritime Heritage Trail", level: "hard", note: "An underwater trail of shipwrecks for experienced snorkelers and divers." }
+    ],
+    social: [
+      { name: "Boca Chita Lighthouse", level: "easy", why: "A little stone lighthouse on a bright blue harbor." },
+      { name: "Stiltsville", level: "easy", why: "Houses on stilts in the middle of the bay, seen on boat tours." }
+    ],
+    airports: [
+      { label: "Nearest", code: "MIA", name: "Miami International", drive: "about 45 min", note: "" },
+      { label: "Another option", code: "FLL", name: "Fort Lauderdale–Hollywood International", drive: "about 1 hr 15 min", note: "" }
+    ],
+    driveTo: "Dante Fascell Visitor Center",
+    goodToKnow: "Most of the park is water, so book a boat tour to see more than the visitor center. Everglades is only about 45 minutes away.",
+    officialUrl: "https://www.nps.gov/bisc/index.htm",
+    lastChecked: "December 2026"
+  },
+  {
+    id: "dry-tortugas",
+    name: "Dry Tortugas",
+    states: ["Florida"],
+    lat: 24.6285,
+    lng: -82.8732,
+    summary: "A huge brick fort on a tiny island, 70 miles west of Key West.",
+    photo: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Fort_Jefferson_at_Dry_Tortugas_National_Park%2C_Florida_%28c285c18f-e73b-4cd5-8af1-eca100fc891d%29.jpg/1280px-Fort_Jefferson_at_Dry_Tortugas_National_Park%2C_Florida_%28c285c18f-e73b-4cd5-8af1-eca100fc891d%29.jpg",
+      page: "https://commons.wikimedia.org/wiki/File:Fort_Jefferson_at_Dry_Tortugas_National_Park,_Florida_(c285c18f-e73b-4cd5-8af1-eca100fc891d).jpg",
+      credit: "National Park Service",
+      alt: "Fort Jefferson's brick walls surrounded by turquoise water."
+    },
+    bestMonths: [12, 1, 2, 3, 4, 5],
+    weatherNote: "Winter and spring are calmer. Summer is hot, and hurricane season runs June to November.",
+    crowdNote: "Visitor numbers are limited by the ferry, which often sells out.",
+    mustSees: [
+      { name: "Ferry from Key West", level: "easy", note: "A 2-hour 15-minute ride on the Yankee Freedom, with breakfast and lunch included." },
+      { name: "Fort Jefferson", level: "easy", note: "Walk through the brick arches of one of the biggest forts in the country." },
+      { name: "Top of the fort", level: "moderate", note: "Climb spiral stairs for views over the moat and the sea." },
+      { name: "Snorkeling", level: "moderate", note: "Snorkel from the beach along the moat wall. Gear comes with the ferry." }
+    ],
+    social: [
+      { name: "Moat wall", level: "easy", why: "A walkway between the red brick fort and bright turquoise water." }
+    ],
+    airports: [
+      { label: "Nearest", code: "EYW", name: "Key West International", drive: "about 10 min to the ferry", note: "" },
+      { label: "Major", code: "MIA", name: "Miami International", drive: "about 3 hr 30 min to Key West", note: "" }
+    ],
+    driveTo: "Key West ferry terminal",
+    goodToKnow: "You can only get there by ferry, seaplane or private boat. There's no food, water or store on the island except on the ferry. The ferry skips some days for maintenance, so check its schedule.",
+    officialUrl: "https://www.nps.gov/drto/index.htm",
+    lastChecked: "December 2026"
   }
 ];
